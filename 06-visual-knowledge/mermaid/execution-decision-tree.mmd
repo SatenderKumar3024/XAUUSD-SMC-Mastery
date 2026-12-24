@@ -1,0 +1,11 @@
+flowchart TD
+  A{"Bias written, with a cancelling price?"} -- no --> N["No trade"]
+  A -- yes --> B{"Setup matches one written model?"}
+  B -- no --> N
+  B -- yes --> C{"Confirming candle closed?"}
+  C -- no --> N
+  C -- yes --> D{"Size, spread and limits checked?"}
+  D -- no --> N
+  D -- yes --> E["Simulated order"]
+  E --> F["Journal"]
+  N --> F
