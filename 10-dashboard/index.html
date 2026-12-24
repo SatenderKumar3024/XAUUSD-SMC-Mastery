@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>XAUUSD learning dashboard</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap top"><div><p class="brand">XAUUSD Smart Money Concepts</p><h1>Learning dashboard</h1></div>
+  <div class="ring" role="img" aria-label="Overall progress"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52"/><circle id="arc" cx="60" cy="60" r="52"/></svg><b id="pct">0%</b></div></div>
+</header>
+<main class="wrap">
+  <section class="next" aria-live="polite"><div><p class="lab">Up next</p><h2 id="nextTitle"></h2><p id="nextText"></p></div><a id="nextLink" class="btn">Open lesson</a></section>
+  <section class="stats" id="stats"></section>
+  <h2>Ten-day roadmap</h2>
+  <nav class="days" id="days" aria-label="Days"></nav>
+  <section id="day"></section>
+  <h2>Reminders</h2>
+  <section class="card"><form id="remForm" class="row"><label>Date <input type="date" id="remDate" required></label><label class="grow">Review <input id="remText" placeholder="For example: review topics 6 to 10" maxlength="120" required></label><button class="btn">Add</button></form><ul id="rems" class="rems"></ul><p class="small">Reminders appear only when you open this page. It cannot send alerts.</p></section>
+  <h2>Backup</h2>
+  <section class="card"><p>Your ticks and notes are saved in this browser only. They are <strong>not</strong> sent to GitHub. Export a backup, or copy the exported topic status into <code>09-learning-progress/progress.json</code> and commit it yourself.</p><div class="row"><button class="btn" id="exp">Export progress</button><label class="btn alt">Import progress<input type="file" id="imp" accept="application/json" hidden></label><button class="btn alt" id="reset">Reset</button></div><p id="msg" class="small" role="status"></p></section>
+</main>
+<footer class="wrap"><p id="ver"></p><p>Education only, not financial advice. Finishing the course does not mean you are ready to trade real money.</p></footer>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>

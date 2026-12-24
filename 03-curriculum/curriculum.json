@@ -1,0 +1,4633 @@
+{
+ "project": "XAUUSD Smart Money Concepts",
+ "author": "Satender Kumar",
+ "version": "0.9.1",
+ "updated": "2026-12-24",
+ "modules": [
+  {
+   "id": 1,
+   "day": 1,
+   "folder": "day-01-market-foundations",
+   "title": "Market Foundations",
+   "book_title": "The Architecture of the Market",
+   "color": "blue",
+   "assignment": "Mark 30 confirmed swings on H1 and M15 gold charts. Label each break BOS, CHoCH or MSS by close."
+  },
+  {
+   "id": 2,
+   "day": 2,
+   "folder": "day-02-liquidity-intelligence",
+   "title": "Liquidity Architecture",
+   "book_title": "The Intelligence of Liquidity",
+   "color": "teal",
+   "assignment": "Map liquidity on ten past sessions before replay. Log each level crossing as sweep, run or unclear."
+  },
+  {
+   "id": 3,
+   "day": 3,
+   "folder": "day-03-price-imbalances",
+   "title": "Price Zones and Imbalances",
+   "book_title": "The Geometry of Price Delivery",
+   "color": "purple",
+   "assignment": "Log 30 FVGs and 20 order blocks, failures included. Fix every boundary rule before marking the chart."
+  },
+  {
+   "id": 4,
+   "day": 4,
+   "folder": "day-04-market-context",
+   "title": "Market Context and Price Delivery",
+   "book_title": "The Context Behind Price",
+   "color": "amber",
+   "assignment": "Build ten top-down sheets: range, sessions, events. Recheck IST times whenever UK or US clocks change."
+  },
+  {
+   "id": 5,
+   "day": 5,
+   "folder": "day-05-execution-models",
+   "title": "Advanced Execution Models",
+   "book_title": "The Architecture of Execution",
+   "color": "green",
+   "assignment": "Sort 20 past setups: reversal, continuation, no trade. Write a full order ticket for each one that qualifies."
+  },
+  {
+   "id": 6,
+   "day": 6,
+   "folder": "day-06-professional-systems",
+   "title": "Risk, Validation and Performance",
+   "book_title": "The Professional Trading System",
+   "color": "navy",
+   "assignment": "Verify your broker’s contract size, then size 20 trades. Draft version 1.0 of your trading rulebook."
+  }
+ ],
+ "practical_days": [
+  {
+   "day": 7,
+   "title": "Chart Intelligence",
+   "subtitle": "Historical chart annotation",
+   "folder": "day-07-chart-annotation",
+   "stage": "Recognition"
+  },
+  {
+   "day": 8,
+   "title": "Strategy Validation",
+   "subtitle": "Quantitative backtesting",
+   "folder": "day-08-backtesting",
+   "stage": "Application"
+  },
+  {
+   "day": 9,
+   "title": "Execution Discipline",
+   "subtitle": "Forward simulation",
+   "folder": "day-09-forward-simulation",
+   "stage": "Validation"
+  },
+  {
+   "day": 10,
+   "title": "Competency Assessment",
+   "subtitle": "Final assessment and personal rulebook",
+   "folder": "day-10-final-assessment",
+   "stage": "Consistency"
+  }
+ ],
+ "sources": {
+  "CME": {
+   "author": "CME Group",
+   "title": "COMEX gold futures contract specifications",
+   "url": "https://www.cmegroup.com/markets/metals/precious/gold.contractSpecs.html",
+   "type": "Exchange",
+   "strength": "A",
+   "note": "Contract size, tick and hours. The page text was not readable by the checking tool; figures were confirmed on the CME fact card.",
+   "checked": "2026-12-24"
+  },
+  "CME-FC": {
+   "author": "CME Group",
+   "title": "Gold futures and options fact card",
+   "url": "https://www.cmegroup.com/content/dam/cmegroup/market-regulation/files/gold-futures-and-options-fact-card.pdf",
+   "type": "Exchange",
+   "strength": "A",
+   "note": "100 troy ounces, $0.10 minimum move, 60-minute daily break.",
+   "checked": "2026-12-24"
+  },
+  "LBMA": {
+   "author": "LBMA / ICE Benchmark Administration",
+   "title": "LBMA Gold Price",
+   "url": "https://www.lbma.org.uk/prices-and-data/lbma-gold-price/lbma-gold-price",
+   "type": "Benchmark",
+   "strength": "A",
+   "note": "Auctions at 10:30 and 15:00 London time.",
+   "checked": "2026-12-24"
+  },
+  "IBA": {
+   "author": "ICE Benchmark Administration",
+   "title": "IBA Gold Auction Specification, March 2025",
+   "url": "https://www.ice.com/publicdocs/futures/IBA_Gold_Auction_Specification.pdf",
+   "type": "Benchmark",
+   "strength": "A",
+   "note": "Auction rounds last 30 seconds.",
+   "checked": "2026-12-24"
+  },
+  "WGC": {
+   "author": "World Gold Council",
+   "title": "Gold market primer: market size and structure",
+   "url": "https://www.gold.org/goldhub/research/market-primer/gold-market-primer-market-size-and-structure",
+   "type": "Industry",
+   "strength": "A",
+   "note": "Average 2025 turnover of US$361bn a day, with more than US$180bn in London OTC trading.",
+   "checked": "2026-12-24"
+  },
+  "CFTC": {
+   "author": "CFTC",
+   "title": "Disaggregated Commitments of Traders, explanatory notes",
+   "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/DisaggregatedExplanatoryNotes/index.htm",
+   "type": "Regulator",
+   "strength": "A",
+   "note": "Four trader groups; Tuesday positions, normally released on Friday.",
+   "checked": "2026-12-24"
+  },
+  "CHIFED": {
+   "author": "Federal Reserve Bank of Chicago",
+   "title": "What Drives Gold Prices? Chicago Fed Letter 464 (2021)",
+   "url": "https://www.chicagofed.org/publications/chicago-fed-letter/2021/464",
+   "type": "Central bank",
+   "strength": "A",
+   "note": "Inflation expectations, real rates and pessimism as drivers.",
+   "checked": "2026-12-24"
+  },
+  "DFII": {
+   "author": "FRED, Federal Reserve Bank of St. Louis",
+   "title": "10-year inflation-indexed Treasury yield (DFII10)",
+   "url": "https://fred.stlouisfed.org/series/DFII10",
+   "type": "Data",
+   "strength": "A",
+   "note": "Daily real-yield series.",
+   "checked": "2026-12-24"
+  },
+  "FOMC": {
+   "author": "Federal Reserve",
+   "title": "FOMC meeting calendars",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "type": "Central bank",
+   "strength": "A",
+   "note": "Official meeting dates, including 2027.",
+   "checked": "2026-12-24"
+  },
+  "OSLER": {
+   "author": "Osler, C. (2002)",
+   "title": "Stop-Loss Orders and Price Cascades in Currency Markets, NY Fed Staff Report 150",
+   "url": "https://www.newyorkfed.org/research/staff_reports/sr150",
+   "type": "Research",
+   "strength": "A",
+   "note": "Stop clusters and fast moves in currency markets, not gold.",
+   "checked": "2026-12-24"
+  },
+  "AGG": {
+   "author": "Aggarwal, R. and Lucey, B. (2007)",
+   "title": "Psychological barriers in gold prices? Review of Financial Economics 16(2)",
+   "url": "https://econpapers.repec.org/RePEc:wly:revfec:v:16:y:2007:i:2:p:217-230",
+   "type": "Peer-reviewed",
+   "strength": "A",
+   "note": "Evidence of round-number effects in gold.",
+   "checked": "2026-12-24"
+  },
+  "HAUPT": {
+   "author": "Hauptfleisch, M., Putniņš, T. and Lucey, B. (2016)",
+   "title": "Who Sets the Price of Gold? London or New York, Journal of Futures Markets 36(6)",
+   "url": "https://opus.lib.uts.edu.au/handle/10453/41414",
+   "type": "Peer-reviewed",
+   "strength": "A",
+   "note": "Both centres matter; New York futures play the larger role on average.",
+   "checked": "2026-12-24"
+  },
+  "BATTEN": {
+   "author": "Batten, J. et al. (2018)",
+   "title": "Does intraday technical trading have predictive power in precious metal markets?",
+   "url": "https://eprints.soton.ac.uk/411993/",
+   "type": "Peer-reviewed",
+   "strength": "A",
+   "note": "Moving-average rules: some predictability in gold, none in silver.",
+   "checked": "2026-12-24"
+  },
+  "ODEAN": {
+   "author": "Odean, T. (1998)",
+   "title": "Are Investors Reluctant to Realize Their Losses? Journal of Finance 53(5)",
+   "url": "https://faculty.haas.berkeley.edu/odean/papers/disposition/disposition.html",
+   "type": "Peer-reviewed",
+   "strength": "A",
+   "note": "10,000 brokerage accounts; the disposition effect in shares.",
+   "checked": "2026-12-24"
+  },
+  "PBO": {
+   "author": "Bailey, D. et al. (2017)",
+   "title": "The Probability of Backtest Overfitting, Journal of Computational Finance 20(4)",
+   "url": "https://escholarship.org/uc/item/4w1110bb",
+   "type": "Peer-reviewed",
+   "strength": "A",
+   "note": "Why ordinary hold-out tests can mislead.",
+   "checked": "2026-12-24"
+  },
+  "DSR": {
+   "author": "Bailey, D. and López de Prado, M. (2014)",
+   "title": "The Deflated Sharpe Ratio",
+   "url": "https://papers.ssrn.com/abstract=2460551",
+   "type": "Peer-reviewed",
+   "strength": "A",
+   "note": "Corrects performance for the number of attempts.",
+   "checked": "2026-12-24"
+  },
+  "SSRN": {
+   "author": "Babayans, K. (2026)",
+   "title": "Is There Timing in Smart Money? (working paper)",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7608245",
+   "type": "Working paper",
+   "strength": "Preliminary",
+   "note": "Rule-based SMC on spot gold, 2012–2026: no measurable value from entry timing. Not peer-reviewed.",
+   "checked": "2026-12-24"
+  },
+  "FALS": {
+   "author": "AaroNLaU0307 (GitHub)",
+   "title": "Multi-instrument SMC backtest study (code repository)",
+   "url": "https://github.com/AaroNLaU0307/quant-backtest-framework",
+   "type": "Practitioner test",
+   "strength": "Preliminary",
+   "note": "0 of 210 tests survived correction. Not peer-reviewed.",
+   "checked": "2026-12-24"
+  },
+  "LEAK": {
+   "author": "GifariKemal",
+   "title": "Look-ahead leak in an order-block backtest (issue 4)",
+   "url": "https://github.com/GifariKemal/xaubot-ai/issues/4",
+   "type": "Practitioner test",
+   "strength": "Preliminary",
+   "note": "One case: reported win rate fell from 63.9% to about 35% after a fix.",
+   "checked": "2026-12-24"
+  },
+  "ICT": {
+   "author": "Huddleston, M. (2022)",
+   "title": "2022 ICT Mentorship, Episode 6",
+   "url": "https://www.youtube.com/watch?v=Bkt8B3kLATQ",
+   "type": "Practitioner",
+   "strength": "B",
+   "note": "Original teaching on gaps and structure shifts. Defines terms; proves nothing. Checked through episode summaries, not watched.",
+   "checked": "2026-12-24"
+  },
+  "BREAKER": {
+   "author": "TMGM Academy",
+   "title": "Breaker block and mitigation block definitions",
+   "url": "https://www.tmgm.com/en-in/academy/trading-academy/breaker-block",
+   "type": "Practitioner",
+   "strength": "B",
+   "note": "A sweep separates the two block types. Broker education page.",
+   "checked": "2026-12-24"
+  },
+  "SB": {
+   "author": "LuxAlgo",
+   "title": "Silver Bullet concept page",
+   "url": "https://www.luxalgo.com/library/concept/silver-bullet/",
+   "type": "Practitioner",
+   "strength": "B",
+   "note": "3–4 AM, 10–11 AM and 2–3 PM New York time.",
+   "checked": "2026-12-24"
+  },
+  "RBI": {
+   "author": "Reserve Bank of India",
+   "title": "Alert List of unauthorised forex entities",
+   "url": "https://rbi.org.in/Scripts/Bs_viewcontent.aspx?Id=4235",
+   "type": "Regulator",
+   "strength": "A",
+   "note": "Absence from the list does not mean an entity is authorised.",
+   "checked": "2026-12-24"
+  },
+  "BLS": {
+   "author": "US Bureau of Labor Statistics",
+   "title": "Release schedule 2027",
+   "url": "https://www.bls.gov/schedule/2027/home.htm",
+   "type": "Official",
+   "strength": "A",
+   "note": "CPI and jobs reports are scheduled for 08:30 Eastern Time.",
+   "checked": "2026-12-24"
+  },
+  "BIS": {
+   "author": "Bank for International Settlements",
+   "title": "OTC derivatives statistics at end-June 2025",
+   "url": "https://www.bis.org/publ/otc_hy2512.htm",
+   "type": "Official",
+   "strength": "A",
+   "note": "Twice-yearly totals for dealer derivatives, including gold. Totals only, not individual trades.",
+   "checked": "2026-12-24"
+  }
+ },
+ "topics": [
+  {
+   "id": 1,
+   "day": 1,
+   "module": 1,
+   "title": "Gold Market Architecture",
+   "title_lines": [
+    "Gold Market",
+    "Architecture"
+   ],
+   "file": "day-01-market-foundations/01-gold-market-architecture.md",
+   "difficulty": "Beginner",
+   "prerequisites": [],
+   "objective": "Explain which gold product your chart shows and why prices differ between venues.",
+   "subtopics": [
+    {
+     "name": "Troy-ounce price quotation",
+     "meaning": "Gold is quoted in US dollars per troy ounce, about 31.1 grams."
+    },
+    {
+     "name": "Loco London OTC market",
+     "meaning": "Dealers trade directly with each other in London; there is no central order book."
+    },
+    {
+     "name": "COMEX gold futures (GC)",
+     "meaning": "The main US futures contract: 100 troy ounces, moving in $0.10 steps ($10 per contract)."
+    },
+    {
+     "name": "Shanghai gold markets",
+     "meaning": "Chinese exchanges trade gold in local currency and influence Asian hours."
+    },
+    {
+     "name": "LBMA AM and PM auctions",
+     "meaning": "Benchmark auctions at 10:30 and 15:00 London time."
+    },
+    {
+     "name": "Spot, futures and CFDs",
+     "meaning": "Three different products: near-immediate gold, a dated contract, and a price deal with a broker."
+    },
+    {
+     "name": "Spot–futures basis",
+     "meaning": "The changing gap between futures and spot prices."
+    },
+    {
+     "name": "Exchange for Physical (EFP)",
+     "meaning": "A private swap that links futures positions with physical gold."
+    },
+    {
+     "name": "Broker price feeds",
+     "meaning": "Your chart shows your broker’s own quotes, not a world tape."
+    },
+    {
+     "name": "Physical gold bars",
+     "meaning": "Large bars held in vaults support the wholesale market; most traders never handle them."
+    },
+    {
+     "name": "Institutional participants",
+     "meaning": "Banks, funds, miners, refiners and central banks trade for different reasons."
+    },
+    {
+     "name": "Price formation",
+     "meaning": "The price forms where buyers and sellers in linked markets agree to trade."
+    }
+   ],
+   "book_subtopics": [
+    "Troy-ounce price quotation",
+    "Loco London OTC market",
+    "COMEX gold futures (GC)",
+    "Shanghai gold markets",
+    "LBMA AM and PM auctions",
+    "Spot, futures and CFDs",
+    "Spot–futures basis",
+    "Exchange for Physical (EFP)",
+    "Broker price feeds"
+   ],
+   "book_evidence": "A",
+   "mechanism": "Gold trades in linked markets. Arbitrage pulls their prices together, while financing, contract terms and broker mark-ups keep small gaps between them.",
+   "xauusd_application": "A level copied from COMEX futures will not match your broker’s XAUUSD chart exactly.",
+   "timeframes": "All timeframes; compare venues on H1.",
+   "identification": [
+    "Symbol and provider name",
+    "Contract type: spot, CFD or futures",
+    "Quote currency and unit"
+   ],
+   "rules": [
+    "Record your broker’s contract size, tick size and hours.",
+    "Measure the futures–spot gap at the same clock time.",
+    "Never copy a price level between products without adjusting it."
+   ],
+   "validation": "Prices from different venues move together during busy hours.",
+   "invalidation": "A gap that stays unexplained by financing or spread: check the feed.",
+   "limitations": "London dealer trades are not published trade by trade.",
+   "checkpoint": "Fill in a one-page comparison of spot, CFD and futures without notes.",
+   "claims": [
+    {
+     "text": "Gold trades in several linked venues.",
+     "evidence": "A"
+    },
+    {
+     "text": "COMEX GC is 100 oz with a $0.10 tick.",
+     "evidence": "A"
+    },
+    {
+     "text": "Futures contribute more to price discovery than their volume suggests.",
+     "evidence": "A"
+    }
+   ],
+   "sources": [
+    "CME",
+    "CME-FC",
+    "LBMA",
+    "WGC",
+    "HAUPT",
+    "BIS"
+   ],
+   "visual_assets": [
+    "topic-01"
+   ],
+   "assignment": "Open XAUUSD and COMEX gold side by side. Write down the price gap at three different times.",
+   "plain": {
+    "question": "Where does the gold price come from?",
+    "answer": "There is no single gold shop for the world. Gold trades in several big markets at once, and your broker shows you a price based on them.",
+    "words": [
+     [
+      "XAUUSD",
+      "The price of one troy ounce of gold in US dollars."
+     ],
+     [
+      "Spot",
+      "Gold priced for near-immediate settlement."
+     ],
+     [
+      "Futures",
+      "A contract to trade gold at a later date. COMEX is the main US market."
+     ],
+     [
+      "CFD",
+      "A deal with your broker on the price. You never own the gold."
+     ],
+     [
+      "OTC",
+      "“Over the counter”: dealers trade directly, not on an exchange."
+     ]
+    ],
+    "watch_out": "Two brokers can show slightly different gold prices. That is normal, not a trick.",
+    "evidence": "A"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.1",
+    "date": "2026-12-24",
+    "note": "Added subtopics: Physical gold bars, Institutional participants, Price formation"
+   }
+  },
+  {
+   "id": 2,
+   "day": 1,
+   "module": 1,
+   "title": "Market Microstructure & Order Mechanics",
+   "title_lines": [
+    "Market Microstructure",
+    "& Order Mechanics"
+   ],
+   "file": "day-01-market-foundations/02-market-microstructure.md",
+   "difficulty": "Beginner",
+   "prerequisites": [
+    1
+   ],
+   "objective": "Describe how orders meet and why spreads and slippage exist.",
+   "subtopics": [
+    {
+     "name": "Bid, ask and midpoint",
+     "meaning": "Sell at the bid, buy at the ask; the midpoint is halfway between."
+    },
+    {
+     "name": "Market and limit orders",
+     "meaning": "Market orders take the price now; limit orders wait for a price."
+    },
+    {
+     "name": "Stop and stop-limit orders",
+     "meaning": "Stops become market orders when touched; stop-limits add a price limit."
+    },
+    {
+     "name": "Order book and matching",
+     "meaning": "Exchanges match buyers and sellers by price and time."
+    },
+    {
+     "name": "Depth and resiliency",
+     "meaning": "How much is waiting, and how fast it refills after a big trade."
+    },
+    {
+     "name": "Price impact",
+     "meaning": "Large orders move price as they use up waiting orders."
+    },
+    {
+     "name": "Tick volume vs real volume",
+     "meaning": "Broker tick volume counts price updates, not ounces traded."
+    },
+    {
+     "name": "Open interest and COT data",
+     "meaning": "Open contracts, and a weekly US report on who holds them."
+    },
+    {
+     "name": "What candles cannot show",
+     "meaning": "Candles hide who traded, how much and why."
+    },
+    {
+     "name": "Slippage",
+     "meaning": "The gap between the price you expected and the price you got."
+    }
+   ],
+   "book_subtopics": [
+    "Bid, ask and midpoint",
+    "Market and limit orders",
+    "Stop and stop-limit orders",
+    "Order book and matching",
+    "Depth and resiliency",
+    "Price impact",
+    "Tick volume vs real volume",
+    "Open interest and COT data",
+    "What candles cannot show"
+   ],
+   "book_evidence": "A",
+   "mechanism": "An eager order uses up waiting orders. If too few are waiting, price moves to the next level to find more.",
+   "xauusd_application": "Thin periods and news releases can widen gold spreads and turn a good-looking entry into a poor one.",
+   "timeframes": "Ticks, M1 and M5.",
+   "identification": [
+    "Current bid and ask",
+    "Spread compared with its normal value",
+    "Time of day and scheduled news"
+   ],
+   "rules": [
+    "Log the spread before every simulated entry.",
+    "Skip entries when the spread exceeds your written limit.",
+    "Treat tick volume as activity, not as size."
+   ],
+   "validation": "Your logged spread and fills match your cost assumptions.",
+   "invalidation": "Any conclusion about who traded that rests on candles alone.",
+   "limitations": "Retail charts show one broker’s quotes only.",
+   "checkpoint": "Correctly explain ten order situations, including a stop that slips.",
+   "claims": [
+    {
+     "text": "Market orders consume resting orders.",
+     "evidence": "A"
+    },
+    {
+     "text": "CFTC position data are for Tuesday and usually released on Friday.",
+     "evidence": "A"
+    },
+    {
+     "text": "A candle pattern identifies a bank’s order.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "CME",
+    "CFTC",
+    "HAUPT"
+   ],
+   "visual_assets": [
+    "topic-02"
+   ],
+   "assignment": "Note your broker’s spread at a quiet hour, a busy hour and just after a news release.",
+   "plain": {
+    "question": "What actually makes the price move?",
+    "answer": "Price moves when eager buyers or sellers use up the orders waiting at the current price. It then has to jump to the next price.",
+    "words": [
+     [
+      "Bid",
+      "The price you get when you sell."
+     ],
+     [
+      "Ask",
+      "The price you pay when you buy."
+     ],
+     [
+      "Spread",
+      "The gap between bid and ask. It is a cost to you."
+     ],
+     [
+      "Market order",
+      "“Do it now.” You accept the available price."
+     ],
+     [
+      "Limit order",
+      "“Only at my price or better.” It may never fill."
+     ]
+    ],
+    "watch_out": "A candle shows where price went. It does not show who traded or why.",
+    "evidence": "A"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.1",
+    "date": "2026-12-24",
+    "note": "Added subtopics: Slippage"
+   }
+  },
+  {
+   "id": 3,
+   "day": 1,
+   "module": 1,
+   "title": "Market Structure & Swing Analysis",
+   "title_lines": [
+    "Market Structure",
+    "& Swing Analysis"
+   ],
+   "file": "day-01-market-foundations/03-market-structure.md",
+   "difficulty": "Beginner",
+   "prerequisites": [
+    1,
+    2
+   ],
+   "objective": "Mark swings with a fixed rule and name the state: up, down or range.",
+   "subtopics": [
+    {
+     "name": "Swing highs",
+     "meaning": "A peak confirmed by lower highs on both sides."
+    },
+    {
+     "name": "Swing lows",
+     "meaning": "A valley confirmed by higher lows on both sides."
+    },
+    {
+     "name": "Higher highs, higher lows",
+     "meaning": "The pattern of an uptrend."
+    },
+    {
+     "name": "Lower highs, lower lows",
+     "meaning": "The pattern of a downtrend."
+    },
+    {
+     "name": "Range-bound structure",
+     "meaning": "Overlapping swings with no net progress."
+    },
+    {
+     "name": "Pivot confirmation delay",
+     "meaning": "A pivot is known only after the candles to its right close."
+    },
+    {
+     "name": "Impulse and corrective legs",
+     "meaning": "Fast moves with the trend, slower moves against it."
+    },
+    {
+     "name": "ATR-scaled swings",
+     "meaning": "Judge swing size against recent average range, not fixed dollars."
+    },
+    {
+     "name": "Inside and outside bars",
+     "meaning": "Candles inside or around the previous one need a written rule."
+    },
+    {
+     "name": "Trending structure",
+     "meaning": "New highs or new lows keep forming in one direction."
+    }
+   ],
+   "book_subtopics": [
+    "Swing highs",
+    "Swing lows",
+    "Higher highs, higher lows",
+    "Lower highs, lower lows",
+    "Range-bound structure",
+    "Pivot confirmation delay",
+    "Impulse and corrective legs",
+    "ATR-scaled swings",
+    "Inside and outside bars"
+   ],
+   "book_evidence": "B",
+   "mechanism": "Swings compress a noisy chart into a short list of turning points that can be compared.",
+   "xauusd_application": "Gold’s long wicks create false turns, so the rule must be fixed before you look.",
+   "timeframes": "D1, H4, H1 and M15.",
+   "identification": [
+    "A candle higher (or lower) than two on each side",
+    "The order of the last two highs and two lows",
+    "Overlap that signals a range"
+   ],
+   "rules": [
+    "Use two candles on each side as a starting rule.",
+    "Confirm a pivot only after both right-hand candles close.",
+    "Call it a range if highs and lows disagree."
+   ],
+   "validation": "A second person using your rule marks the same swings.",
+   "invalidation": "Any swing moved after later candles appeared.",
+   "limitations": "Structure describes the past; it does not forecast.",
+   "checkpoint": "At least 90% agreement with your own written rule on 30 swings.",
+   "claims": [
+    {
+     "text": "Swing sequences describe direction.",
+     "evidence": "B"
+    },
+    {
+     "text": "A pivot needs later candles to be confirmed.",
+     "evidence": "A"
+    }
+   ],
+   "sources": [
+    "ICT",
+    "BATTEN"
+   ],
+   "visual_assets": [
+    "topic-03"
+   ],
+   "assignment": "On one H1 gold chart, mark ten peaks and ten valleys. Then write: up, down or range.",
+   "plain": {
+    "question": "Is gold going up, down or sideways?",
+    "answer": "Look at the turning points. Rising highs and lows mean up. Falling highs and lows mean down. Anything else is a range.",
+    "words": [
+     [
+      "Swing high",
+      "A peak with lower candles on both sides."
+     ],
+     [
+      "Swing low",
+      "A valley with higher candles on both sides."
+     ],
+     [
+      "Uptrend",
+      "Each peak and each valley is higher than the last."
+     ],
+     [
+      "Downtrend",
+      "Each peak and each valley is lower than the last."
+     ],
+     [
+      "Range",
+      "Price moves sideways between a top and a bottom."
+     ]
+    ],
+    "watch_out": "You only know a peak is a peak after the next candles close. Do not mark it early.",
+    "evidence": "B"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.1",
+    "date": "2026-12-24",
+    "note": "Added subtopics: Trending structure"
+   }
+  },
+  {
+   "id": 4,
+   "day": 1,
+   "module": 1,
+   "title": "Internal & External Structural Hierarchy",
+   "title_lines": [
+    "Internal & External",
+    "Structural Hierarchy"
+   ],
+   "file": "day-01-market-foundations/04-structural-hierarchy.md",
+   "difficulty": "Beginner",
+   "prerequisites": [
+    3
+   ],
+   "objective": "Separate the main structure from the small waves inside it.",
+   "subtopics": [
+    {
+     "name": "External structure",
+     "meaning": "The large swings that define the main range."
+    },
+    {
+     "name": "Internal structure",
+     "meaning": "Small swings inside one large leg."
+    },
+    {
+     "name": "Major and minor pivots",
+     "meaning": "A written size rule that separates big turns from small ones."
+    },
+    {
+     "name": "Protected highs",
+     "meaning": "In a downtrend, the high that must hold."
+    },
+    {
+     "name": "Protected lows",
+     "meaning": "In an uptrend, the low that must hold."
+    },
+    {
+     "name": "Nested price legs",
+     "meaning": "Every leg contains smaller legs."
+    },
+    {
+     "name": "Pullbacks inside a trend",
+     "meaning": "A move against the main direction that leaves it intact."
+    },
+    {
+     "name": "External boundary break",
+     "meaning": "A close beyond the big range, which changes the main structure."
+    },
+    {
+     "name": "Conflicting structure states",
+     "meaning": "Two scales point different ways, so you wait or follow the larger one."
+    }
+   ],
+   "book_subtopics": [
+    "External structure",
+    "Internal structure",
+    "Major and minor pivots",
+    "Protected highs",
+    "Protected lows",
+    "Nested price legs",
+    "Pullbacks inside a trend",
+    "External boundary break",
+    "Conflicting structure states"
+   ],
+   "book_evidence": "B",
+   "mechanism": "A large leg is made of smaller legs, so two directions can be true at once on different scales.",
+   "xauusd_application": "A sharp M15 fall in gold can sit entirely inside a healthy H4 rise.",
+   "timeframes": "H4 or H1 for the outside; M15 or M5 for the inside.",
+   "identification": [
+    "The last confirmed large high and low",
+    "Smaller swings between them",
+    "The protected level"
+   ],
+   "rules": [
+    "Draw the outer high and low first.",
+    "Treat every swing between them as internal.",
+    "Change the outer structure only after a close beyond it."
+   ],
+   "validation": "Internal breaks stay inside the outer range.",
+   "invalidation": "A close beyond the protected level.",
+   "limitations": "Which swing counts as “major” is your rule, not a fact.",
+   "checkpoint": "Label ten H1 legs and their M5 waves with nine or more correct.",
+   "claims": [
+    {
+     "text": "Structure is nested across timeframes.",
+     "evidence": "B"
+    },
+    {
+     "text": "An internal break always comes before a reversal.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "ICT"
+   ],
+   "visual_assets": [
+    "topic-04"
+   ],
+   "assignment": "Mark one big H4 move. Open M15 and find the small waves inside it.",
+   "plain": {
+    "question": "Is this a big turn or just a small wave?",
+    "answer": "Every large move has smaller moves inside it. A small drop inside a big rise is often a pause, not a new trend.",
+    "words": [
+     [
+      "External structure",
+      "The big peaks and valleys that set the main direction."
+     ],
+     [
+      "Internal structure",
+      "The small waves inside one big move."
+     ],
+     [
+      "Pullback",
+      "A short move against the main direction."
+     ],
+     [
+      "Protected low",
+      "The valley that must hold for an uptrend to stay intact."
+     ],
+     [
+      "Protected high",
+      "The peak that must hold for a downtrend to stay intact."
+     ]
+    ],
+    "watch_out": "Do not call the whole trend finished because a five-minute chart turned.",
+    "evidence": "B"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.0",
+    "date": "2026-12-24",
+    "note": "First version"
+   }
+  },
+  {
+   "id": 5,
+   "day": 1,
+   "module": 1,
+   "title": "Structural Transitions: BOS, CHoCH & MSS",
+   "title_lines": [
+    "Structural Transitions:",
+    "BOS, CHoCH & MSS"
+   ],
+   "file": "day-01-market-foundations/05-structural-transitions.md",
+   "difficulty": "Beginner",
+   "prerequisites": [
+    3,
+    4
+   ],
+   "objective": "Label BOS, CHoCH and MSS the same way every time.",
+   "subtopics": [
+    {
+     "name": "Break of structure (BOS)",
+     "meaning": "A close past a swing in the trend’s direction."
+    },
+    {
+     "name": "Change of character (CHoCH)",
+     "meaning": "The first close against the trend past a protected swing."
+    },
+    {
+     "name": "Market structure shift (MSS)",
+     "meaning": "A break against the trend that also shows displacement."
+    },
+    {
+     "name": "Change in delivery (CISD)",
+     "meaning": "A close beyond the open of the opposing candle run; earlier but noisier."
+    },
+    {
+     "name": "Close versus wick break",
+     "meaning": "Count closes only; a wick through is not a break."
+    },
+    {
+     "name": "First-break-only rule",
+     "meaning": "Label only the first close past each level."
+    },
+    {
+     "name": "Displacement-backed shifts",
+     "meaning": "Check the strength of the breaking candle against ATR."
+    },
+    {
+     "name": "Failed structural breaks",
+     "meaning": "Breaks that quickly return inside."
+    },
+    {
+     "name": "Transition labelling rules",
+     "meaning": "A fixed order for applying the labels, so two people agree."
+    },
+    {
+     "name": "Structural confirmation",
+     "meaning": "A finished close beyond the level, as your rule requires."
+    },
+    {
+     "name": "Structural invalidation",
+     "meaning": "The level or close that proves your reading wrong."
+    }
+   ],
+   "book_subtopics": [
+    "Break of structure (BOS)",
+    "Change of character (CHoCH)",
+    "Market structure shift (MSS)",
+    "Change in delivery (CISD)",
+    "Close versus wick break",
+    "First-break-only rule",
+    "Displacement-backed shifts",
+    "Failed structural breaks",
+    "Transition labelling rules"
+   ],
+   "book_evidence": "B",
+   "mechanism": "The labels record which protected level closed first and how strongly.",
+   "xauusd_application": "News wicks on gold often pierce a level without closing beyond it.",
+   "timeframes": "H1, M15 and M5.",
+   "identification": [
+    "The most recent protected level",
+    "A completed close beyond it",
+    "Strength of the breaking candle"
+   ],
+   "rules": [
+    "BOS: a close past a swing with the trend.",
+    "CHoCH: the first close against the trend past the protected swing.",
+    "MSS: a CHoCH whose candle also meets the displacement rule in Topic 11."
+   ],
+   "validation": "The close stands and the next candles hold beyond the level.",
+   "invalidation": "Price closes back on the original side within your set number of candles.",
+   "limitations": "Educators define these terms differently; this project uses one fixed set.",
+   "checkpoint": "Correctly classify 27 of 30 breaks using your frozen rules.",
+   "claims": [
+    {
+     "text": "The labels are conventions.",
+     "evidence": "B"
+    },
+    {
+     "text": "MSS improves the odds of a reversal.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "ICT",
+    "SSRN"
+   ],
+   "visual_assets": [
+    "topic-05"
+   ],
+   "assignment": "Find ten breaks on H1. Label each one BOS or CHoCH, using closes only.",
+   "plain": {
+    "question": "How do I know the trend may be changing?",
+    "answer": "Watch which level breaks. Breaking a level with the trend suggests it continues. Breaking one against the trend is an early warning.",
+    "words": [
+     [
+      "BOS",
+      "Break of structure. Price closes past a level in the trend’s direction."
+     ],
+     [
+      "CHoCH",
+      "Change of character. The first close against the trend."
+     ],
+     [
+      "MSS",
+      "Market structure shift. A break against the trend made with a strong move."
+     ],
+     [
+      "Close",
+      "Where the candle finishes. We count closes, not wicks."
+     ],
+     [
+      "Wick",
+      "The thin line showing where price went but did not stay."
+     ]
+    ],
+    "watch_out": "CHoCH is a warning, not a signal to enter. Teachers also define these terms differently.",
+    "evidence": "B"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.1",
+    "date": "2026-12-24",
+    "note": "Added subtopics: Structural confirmation, Structural invalidation"
+   }
+  },
+  {
+   "id": 6,
+   "day": 2,
+   "module": 2,
+   "title": "Buy-Side & Sell-Side Liquidity",
+   "title_lines": [
+    "Buy-Side & Sell-Side",
+    "Liquidity"
+   ],
+   "file": "day-02-liquidity-intelligence/06-buy-side-sell-side-liquidity.md",
+   "difficulty": "Intermediate",
+   "prerequisites": [
+    2,
+    5
+   ],
+   "objective": "Explain what SMC means by liquidity and what is only assumed.",
+   "subtopics": [
+    {
+     "name": "Buy-side liquidity (BSL)",
+     "meaning": "Buy orders assumed to sit above old highs."
+    },
+    {
+     "name": "Sell-side liquidity (SSL)",
+     "meaning": "Sell orders assumed to sit below old lows."
+    },
+    {
+     "name": "Resting buy stops",
+     "meaning": "Orders that buy if price rises to a level."
+    },
+    {
+     "name": "Resting sell stops",
+     "meaning": "Orders that sell if price falls to a level."
+    },
+    {
+     "name": "Protective or breakout stops",
+     "meaning": "Some stops close trades; others open new ones."
+    },
+    {
+     "name": "Stop-loss clustering",
+     "meaning": "Research on currency orders found stops grouped at certain prices."
+    },
+    {
+     "name": "Stop-cascade mechanics",
+     "meaning": "Triggered stops can push price into more stops."
+    },
+    {
+     "name": "Take-profit clusters",
+     "meaning": "Profit-taking orders tend to gather at round numbers."
+    },
+    {
+     "name": "Observed vs inferred orders",
+     "meaning": "An exchange book is observed; chart “liquidity” is a guess."
+    }
+   ],
+   "book_subtopics": [
+    "Buy-side liquidity (BSL)",
+    "Sell-side liquidity (SSL)",
+    "Resting buy stops",
+    "Resting sell stops",
+    "Protective or breakout stops",
+    "Stop-loss clustering",
+    "Stop-cascade mechanics",
+    "Take-profit clusters",
+    "Observed vs inferred orders"
+   ],
+   "book_evidence": "AB",
+   "mechanism": "Stops become market orders when touched. If many sit together, triggering them can speed up a move.",
+   "xauusd_application": "Old highs, old lows and round numbers on gold are natural places to expect such orders.",
+   "timeframes": "H4, H1, M15 and M5.",
+   "identification": [
+    "Confirmed swing highs and lows",
+    "Round numbers nearby",
+    "Whether price has already traded through"
+   ],
+   "rules": [
+    "Mark buy-side above confirmed highs and sell-side below confirmed lows.",
+    "Write “inferred” beside every level.",
+    "Do not use the word liquidity as a prediction."
+   ],
+   "validation": "Price reaches the level and activity clearly changes.",
+   "invalidation": "Price drifts through with no change in pace.",
+   "limitations": "The stop-loss research covers currencies, not retail gold charts.",
+   "checkpoint": "Classify 20 locations correctly and explain the order types behind them.",
+   "claims": [
+    {
+     "text": "Stop orders cluster and can feed fast moves in currency markets.",
+     "evidence": "A"
+    },
+    {
+     "text": "Gold shows effects around round numbers.",
+     "evidence": "A"
+    },
+    {
+     "text": "Price must travel to liquidity.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "OSLER",
+    "AGG"
+   ],
+   "visual_assets": [
+    "topic-06"
+   ],
+   "assignment": "Mark five old highs and five old lows. Label each buy-side or sell-side.",
+   "plain": {
+    "question": "Where are other traders’ orders likely to be?",
+    "answer": "Many traders put stop orders just above old highs and just below old lows. SMC calls these areas liquidity.",
+    "words": [
+     [
+      "Liquidity",
+      "In SMC: places where many orders probably sit."
+     ],
+     [
+      "Buy-side (BSL)",
+      "Likely buy orders above old highs."
+     ],
+     [
+      "Sell-side (SSL)",
+      "Likely sell orders below old lows."
+     ],
+     [
+      "Stop-loss",
+      "An order that closes your trade to limit a loss."
+     ],
+     [
+      "Stop cascade",
+      "Stops trigger one after another and speed up the move."
+     ]
+    ],
+    "watch_out": "You are guessing where orders sit. A normal gold chart cannot show them.",
+    "evidence": "AB"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.0",
+    "date": "2026-12-24",
+    "note": "First version"
+   }
+  },
+  {
+   "id": 7,
+   "day": 2,
+   "module": 2,
+   "title": "Liquidity Pool Mapping",
+   "title_lines": [
+    "Liquidity Pool",
+    "Mapping"
+   ],
+   "file": "day-02-liquidity-intelligence/07-liquidity-pool-mapping.md",
+   "difficulty": "Intermediate",
+   "prerequisites": [
+    6
+   ],
+   "objective": "Build a short, ranked map of levels before the session.",
+   "subtopics": [
+    {
+     "name": "Equal highs (EQH)",
+     "meaning": "Peaks at nearly the same price."
+    },
+    {
+     "name": "Equal lows (EQL)",
+     "meaning": "Valleys at nearly the same price."
+    },
+    {
+     "name": "Previous-day high and low",
+     "meaning": "The simplest daily reference levels."
+    },
+    {
+     "name": "Previous-week high and low",
+     "meaning": "Stronger references seen by slower traders."
+    },
+    {
+     "name": "Session highs and lows",
+     "meaning": "Edges of the Asian, London and New York ranges."
+    },
+    {
+     "name": "Round-number levels",
+     "meaning": "Prices such as 3000 or 3050; research finds gold reacts around them."
+    },
+    {
+     "name": "Trendline liquidity",
+     "meaning": "Stops assumed to follow a sloping line."
+    },
+    {
+     "name": "Fresh versus spent pools",
+     "meaning": "Remove a level once price has traded through it."
+    },
+    {
+     "name": "Level-tolerance rules",
+     "meaning": "How close two highs must be to count as equal, set before looking."
+    },
+    {
+     "name": "Swing-point liquidity",
+     "meaning": "Orders assumed to sit beyond confirmed swing highs and lows."
+    }
+   ],
+   "book_subtopics": [
+    "Equal highs (EQH)",
+    "Equal lows (EQL)",
+    "Previous-day high and low",
+    "Previous-week high and low",
+    "Session highs and lows",
+    "Round-number levels",
+    "Trendline liquidity",
+    "Fresh versus spent pools",
+    "Level-tolerance rules"
+   ],
+   "book_evidence": "B",
+   "mechanism": "Levels that many people can see may attract orders, but their strength has to be measured.",
+   "xauusd_application": "Previous-day and session extremes are easy to define on gold and easy to test.",
+   "timeframes": "D1, H4, H1 and M15.",
+   "identification": [
+    "Previous day and week extremes",
+    "Session extremes",
+    "Two or more matching highs or lows"
+   ],
+   "rules": [
+    "Keep no more than four active levels.",
+    "Set the “equal” tolerance as a fraction of ATR before looking.",
+    "Delete a level after price trades through it."
+   ],
+   "validation": "A second person picks the same top three levels from your rules.",
+   "invalidation": "Levels added after price has reacted.",
+   "limitations": "A map lists possible places, not directions.",
+   "checkpoint": "Produce ten dated maps with no later edits.",
+   "claims": [
+    {
+     "text": "Visible levels are easy to define objectively.",
+     "evidence": "B"
+    },
+    {
+     "text": "Gold reacts around round numbers on average.",
+     "evidence": "A"
+    },
+    {
+     "text": "A fresh level reverses price reliably.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "AGG",
+    "OSLER"
+   ],
+   "visual_assets": [
+    "topic-07"
+   ],
+   "assignment": "Before looking at today’s price action, draw no more than four levels. See which ones price reached.",
+   "plain": {
+    "question": "Which levels deserve a line on my chart?",
+    "answer": "Only a few. Mark levels that many people can see, and rub them out once price has gone through.",
+    "words": [
+     [
+      "PDH / PDL",
+      "Previous day’s high and low."
+     ],
+     [
+      "PWH / PWL",
+      "Previous week’s high and low."
+     ],
+     [
+      "Equal highs (EQH)",
+      "Two or more peaks at nearly the same price."
+     ],
+     [
+      "Equal lows (EQL)",
+      "Two or more valleys at nearly the same price."
+     ],
+     [
+      "Fresh level",
+      "A level price has not returned to yet."
+     ]
+    ],
+    "watch_out": "Twenty lines on a chart is the same as none. Keep three or four.",
+    "evidence": "B"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.1",
+    "date": "2026-12-24",
+    "note": "Added subtopics: Swing-point liquidity"
+   }
+  },
+  {
+   "id": 8,
+   "day": 2,
+   "module": 2,
+   "title": "Internal & External Range Liquidity",
+   "title_lines": [
+    "Internal & External",
+    "Range Liquidity"
+   ],
+   "file": "day-02-liquidity-intelligence/08-range-liquidity.md",
+   "difficulty": "Intermediate",
+   "prerequisites": [
+    4,
+    7
+   ],
+   "objective": "Name each target as inside or outside a chosen range.",
+   "subtopics": [
+    {
+     "name": "Reference-range selection",
+     "meaning": "Choose one high and one low, then keep them."
+    },
+    {
+     "name": "External range liquidity (ERL)",
+     "meaning": "Liquidity at or beyond the range edges."
+    },
+    {
+     "name": "Internal range liquidity (IRL)",
+     "meaning": "Swings and gaps inside the range."
+    },
+    {
+     "name": "Internal swing objectives",
+     "meaning": "Small highs and lows used as nearby targets."
+    },
+    {
+     "name": "Internal gap objectives",
+     "meaning": "Unfilled gaps used as nearby targets."
+    },
+    {
+     "name": "ERL-to-IRL rotation",
+     "meaning": "After an edge is swept, price may return inside."
+    },
+    {
+     "name": "IRL-to-ERL rotation",
+     "meaning": "After an inside level is reached, price may travel to an edge."
+    },
+    {
+     "name": "Range expansion conditions",
+     "meaning": "A close outside the range ends the rotation idea."
+    },
+    {
+     "name": "Nested range objectives",
+     "meaning": "One timeframe’s inside target can be another’s edge."
+    }
+   ],
+   "book_subtopics": [
+    "Reference-range selection",
+    "External range liquidity (ERL)",
+    "Internal range liquidity (IRL)",
+    "Internal swing objectives",
+    "Internal gap objectives",
+    "ERL-to-IRL rotation",
+    "IRL-to-ERL rotation",
+    "Range expansion conditions",
+    "Nested range objectives"
+   ],
+   "book_evidence": "B",
+   "mechanism": "A range gives every level a position, which makes targets comparable.",
+   "xauusd_application": "Helps an intraday trader choose the nearest sensible target instead of a distant one.",
+   "timeframes": "H4 or H1 range; M15 or M5 targets.",
+   "identification": [
+    "The chosen high and low",
+    "Swings and gaps between them",
+    "Distance to each target"
+   ],
+   "rules": [
+    "Fix the range before naming targets.",
+    "Use the nearest opposite target first.",
+    "Redraw only after a close outside."
+   ],
+   "validation": "Price reaches the named target before breaking the opposite edge.",
+   "invalidation": "A close outside the range.",
+   "limitations": "The rotation idea has no independent proof in the sources reviewed.",
+   "checkpoint": "Classify at least 90% of targets correctly on 15 ranges.",
+   "claims": [
+    {
+     "text": "Inside and outside are definitions.",
+     "evidence": "B"
+    },
+    {
+     "text": "Price alternates between inside and outside liquidity.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "ICT"
+   ],
+   "visual_assets": [
+    "topic-08"
+   ],
+   "assignment": "Draw five H1 ranges. For each, write which was reached first: an inside target or an edge.",
+   "plain": {
+    "question": "Is the target inside the range or outside it?",
+    "answer": "First draw a box around the current range. Targets inside the box are internal. Targets at its edges are external.",
+    "words": [
+     [
+      "Range",
+      "The area between a chosen high and a chosen low."
+     ],
+     [
+      "External (ERL)",
+      "Liquidity at or beyond the edges of the box."
+     ],
+     [
+      "Internal (IRL)",
+      "Smaller swings and gaps inside the box."
+     ],
+     [
+      "Rotation",
+      "The idea that price travels between inside and edge."
+     ],
+     [
+      "Expansion",
+      "Price leaves the box and makes a new range."
+     ]
+    ],
+    "watch_out": "Rotation is only an idea. Strong news can push price straight out of the box.",
+    "evidence": "B"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.0",
+    "date": "2026-12-24",
+    "note": "First version"
+   }
+  },
+  {
+   "id": 9,
+   "day": 2,
+   "module": 2,
+   "title": "Liquidity Sweeps & Runs",
+   "title_lines": [
+    "Liquidity Sweeps",
+    "& Runs"
+   ],
+   "file": "day-02-liquidity-intelligence/09-liquidity-sweeps-runs.md",
+   "difficulty": "Intermediate",
+   "prerequisites": [
+    5,
+    8
+   ],
+   "objective": "Tell a sweep from a run using closes.",
+   "subtopics": [
+    {
+     "name": "Level penetration",
+     "meaning": "Price trades past the level."
+    },
+    {
+     "name": "Close back inside",
+     "meaning": "The candle finishes back on the original side."
+    },
+    {
+     "name": "Bullish sweep",
+     "meaning": "A low is swept and price closes back above it."
+    },
+    {
+     "name": "Bearish sweep",
+     "meaning": "A high is swept and price closes back below it."
+    },
+    {
+     "name": "Liquidity run",
+     "meaning": "Price passes the level and keeps going."
+    },
+    {
+     "name": "Breakout acceptance",
+     "meaning": "Several closes beyond the level."
+    },
+    {
+     "name": "Penetration depth in ATR",
+     "meaning": "How far price went past, measured in ATR."
+    },
+    {
+     "name": "Confirmation window",
+     "meaning": "The number of candles allowed for the close back."
+    },
+    {
+     "name": "Double sweeps",
+     "meaning": "The level is swept twice before any reaction."
+    },
+    {
+     "name": "Sweep identification test",
+     "meaning": "Level first, crossing second, close third, all inside the window."
+    },
+    {
+     "name": "Sweep invalidation",
+     "meaning": "Two closes in a row beyond the level cancel the sweep reading."
+    }
+   ],
+   "book_subtopics": [
+    "Level penetration",
+    "Close back inside",
+    "Bullish sweep",
+    "Bearish sweep",
+    "Liquidity run",
+    "Breakout acceptance",
+    "Penetration depth in ATR",
+    "Confirmation window",
+    "Double sweeps"
+   ],
+   "book_evidence": "BC",
+   "mechanism": "Crossing a level triggers orders. Whether price then holds or returns is only visible after the close.",
+   "xauusd_application": "Gold crosses session extremes often, so guessing early is expensive.",
+   "timeframes": "M15, M5 and M1.",
+   "identification": [
+    "A marked level",
+    "A trade beyond it",
+    "Where the candle closes"
+   ],
+   "rules": [
+    "Sweep: beyond the level, then a close back inside within three candles.",
+    "Run: two closes in a row beyond the level.",
+    "Everything else: unclear."
+   ],
+   "validation": "The written condition is met within the window.",
+   "invalidation": "A later close on the other side.",
+   "limitations": "The three-candle window is a starting choice, not an optimised value.",
+   "checkpoint": "Classify 30 crossings with no change of rule.",
+   "claims": [
+    {
+     "text": "Fast moves can follow stop clusters.",
+     "evidence": "A"
+    },
+    {
+     "text": "A sweep makes a reversal more likely on gold.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "OSLER",
+    "SSRN",
+    "ICT"
+   ],
+   "visual_assets": [
+    "topic-09"
+   ],
+   "assignment": "Find ten times price crossed the previous day’s high or low. Sort them: sweep, run or unclear.",
+   "plain": {
+    "question": "Price crossed a level. Is it a trap or a real break?",
+    "answer": "Wait for the close. If price pokes through and closes back inside, it is a sweep. If it stays outside, it is a run.",
+    "words": [
+     [
+      "Sweep",
+      "Price crosses a level, then closes back inside."
+     ],
+     [
+      "Run",
+      "Price crosses a level and keeps closing beyond it."
+     ],
+     [
+      "Acceptance",
+      "Price is comfortable staying past the level."
+     ],
+     [
+      "Rejection",
+      "Price is quickly pushed back."
+     ],
+     [
+      "Confirmation window",
+      "How many candles you wait before you decide."
+     ]
+    ],
+    "watch_out": "A sweep does not promise a reversal. Price can sweep, pause and then carry on.",
+    "evidence": "BC"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.1",
+    "date": "2026-12-24",
+    "note": "Added subtopics: Sweep identification test, Sweep invalidation"
+   }
+  },
+  {
+   "id": 10,
+   "day": 2,
+   "module": 2,
+   "title": "Inducement & Failed-Move Traps",
+   "title_lines": [
+    "Inducement & Failed-Move Traps"
+   ],
+   "file": "day-02-liquidity-intelligence/10-inducement-failed-moves.md",
+   "difficulty": "Intermediate",
+   "prerequisites": [
+    5,
+    7,
+    9
+   ],
+   "objective": "Describe failed moves without inventing motives.",
+   "subtopics": [
+    {
+     "name": "Inducement (IDM)",
+     "meaning": "A small swing that tempts early entries."
+    },
+    {
+     "name": "Minor swing before a zone",
+     "meaning": "The nearest minor high or low in front of your zone."
+    },
+    {
+     "name": "Bull trap",
+     "meaning": "A break upward that fails."
+    },
+    {
+     "name": "Bear trap",
+     "meaning": "A break downward that fails."
+    },
+    {
+     "name": "Failed range breakout",
+     "meaning": "Price leaves a range and returns."
+    },
+    {
+     "name": "Early-entry risk",
+     "meaning": "Entering before the zone is reached."
+    },
+    {
+     "name": "Trapped-trader hypothesis",
+     "meaning": "The idea that caught traders exit and add fuel."
+    },
+    {
+     "name": "Alternative explanations",
+     "meaning": "News, thin trading or plain noise can look the same."
+    },
+    {
+     "name": "True-breakout comparison",
+     "meaning": "Always compare with breaks that worked."
+    },
+    {
+     "name": "Trap confirmation rules",
+     "meaning": "Fix what counts as failure, and how soon."
+    }
+   ],
+   "book_subtopics": [
+    "Inducement (IDM)",
+    "Minor swing before a zone",
+    "Bull trap",
+    "Bear trap",
+    "Failed range breakout",
+    "Early-entry risk",
+    "Trapped-trader hypothesis",
+    "Alternative explanations",
+    "True-breakout comparison",
+    "Trap confirmation rules"
+   ],
+   "book_evidence": "C",
+   "mechanism": "A break that fails leaves recent entrants losing, and their exits can add to the move back.",
+   "xauusd_application": "Obvious session levels on gold produce many failed breaks, and many good ones.",
+   "timeframes": "M15, M5 and M1.",
+   "identification": [
+    "A minor swing before your zone",
+    "A break beyond it",
+    "A return within the time limit"
+   ],
+   "rules": [
+    "Write the zone first, then mark the minor swing.",
+    "Count a trap only if price returns within your set window.",
+    "Record an equal number of breaks that worked."
+   ],
+   "validation": "The failure happens inside the window.",
+   "invalidation": "Price holds beyond the level.",
+   "limitations": "Intent cannot be seen on a chart; hindsight is a serious risk here.",
+   "checkpoint": "Write one testable trap rule and collect 15 failures and 15 successes.",
+   "claims": [
+    {
+     "text": "Failed breaks are observable.",
+     "evidence": "B"
+    },
+    {
+     "text": "Price was moved on purpose to trap traders.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "ICT"
+   ],
+   "visual_assets": [
+    "topic-10"
+   ],
+   "assignment": "Find five failed breakouts and five that worked. Write one difference between the two groups.",
+   "plain": {
+    "question": "Why do I keep getting in too early?",
+    "answer": "Price may dip past the first small low before reaching the area you really wanted. Early buyers can get stopped out on the way.",
+    "words": [
+     [
+      "Inducement (IDM)",
+      "A small, tempting swing sitting before your real zone."
+     ],
+     [
+      "Bull trap",
+      "An upward break that fails and falls."
+     ],
+     [
+      "Bear trap",
+      "A downward break that fails and rises."
+     ],
+     [
+      "Failed breakout",
+      "Price breaks a level but cannot stay there."
+     ],
+     [
+      "Zone",
+      "A price area you are waiting for, not one exact line."
+     ]
+    ],
+    "watch_out": "Nobody is hunting you personally. Failed breaks also happen for ordinary reasons.",
+    "evidence": "C"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.0",
+    "date": "2026-12-24",
+    "note": "First version"
+   }
+  },
+  {
+   "id": 11,
+   "day": 3,
+   "module": 3,
+   "title": "Displacement & Impulsive Price Delivery",
+   "title_lines": [
+    "Displacement & Impulsive Price Delivery"
+   ],
+   "file": "day-03-price-imbalances/11-displacement.md",
+   "difficulty": "Intermediate",
+   "prerequisites": [
+    2,
+    5
+   ],
+   "objective": "Measure strength instead of judging by eye.",
+   "subtopics": [
+    {
+     "name": "Impulsive candles",
+     "meaning": "Candles with large bodies and small wicks."
+    },
+    {
+     "name": "Body-to-range ratio",
+     "meaning": "Body size divided by full candle height."
+    },
+    {
+     "name": "ATR-normalised size",
+     "meaning": "Candle size divided by recent average range."
+    },
+    {
+     "name": "Directional close strength",
+     "meaning": "A close near the end of the candle."
+    },
+    {
+     "name": "Single-candle displacement",
+     "meaning": "One candle does the work."
+    },
+    {
+     "name": "Multi-candle legs",
+     "meaning": "Two or more strong candles in a row."
+    },
+    {
+     "name": "Follow-through",
+     "meaning": "Later candles keep the ground gained."
+    },
+    {
+     "name": "News-driven spikes",
+     "meaning": "Separate scheduled-news candles from ordinary ones."
+    },
+    {
+     "name": "Exhaustion filter",
+     "meaning": "Skip extreme candles that may already be finished."
+    },
+    {
+     "name": "Momentum qualification",
+     "meaning": "The candle passes both size tests, or it does not count."
+    }
+   ],
+   "book_subtopics": [
+    "Impulsive candles",
+    "Body-to-range ratio",
+    "ATR-normalised size",
+    "Directional close strength",
+    "Single-candle displacement",
+    "Multi-candle legs",
+    "Follow-through",
+    "News-driven spikes",
+    "Exhaustion filter"
+   ],
+   "book_evidence": "B",
+   "mechanism": "Large bodies with little overlap show that one side dominated for that period.",
+   "xauusd_application": "A $5 candle may be large on a quiet day and small on a news day, so compare with ATR.",
+   "timeframes": "H1, M15, M5 and M1.",
+   "identification": [
+    "Body size against recent bodies",
+    "Body as a share of the full candle",
+    "Any scheduled news"
+   ],
+   "rules": [
+    "Starting rule: body at least 1.5 times the median of the last 20 bodies.",
+    "Body at least 70% of the full candle.",
+    "Label news candles separately."
+   ],
+   "validation": "The candle meets both numbers at its close.",
+   "invalidation": "The next candles erase the move.",
+   "limitations": "The thresholds are examples to test, not proven settings.",
+   "checkpoint": "Calculate the rule correctly for 40 candles.",
+   "claims": [
+    {
+     "text": "Candle size can be measured objectively.",
+     "evidence": "A"
+    },
+    {
+     "text": "Displacement shows institutional buying.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "ICT",
+    "SSRN"
+   ],
+   "visual_assets": [
+    "topic-11"
+   ],
+   "assignment": "Find ten large M15 candles. Write how each compares with the ATR at that moment.",
+   "plain": {
+    "question": "Was that a strong move or just noise?",
+    "answer": "A strong move has big candle bodies, small wicks and little overlap. Compare it with recent candles, not a fixed dollar amount.",
+    "words": [
+     [
+      "Displacement",
+      "An unusually strong move in one direction."
+     ],
+     [
+      "Body",
+      "The thick part of a candle, from open to close."
+     ],
+     [
+      "ATR",
+      "Average true range: the normal size of recent candles."
+     ],
+     [
+      "Follow-through",
+      "The next candles keep going the same way."
+     ],
+     [
+      "Exhaustion",
+      "A huge move that runs out of energy."
+     ]
+    ],
+    "watch_out": "A giant candle is not proof that banks are buying. News can cause it too.",
+    "evidence": "B"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.1",
+    "date": "2026-12-24",
+    "note": "Added subtopics: Momentum qualification"
+   }
+  },
+  {
+   "id": 12,
+   "day": 3,
+   "module": 3,
+   "title": "Fair Value Gap",
+   "title_lines": [
+    "Fair Value Gap"
+   ],
+   "file": "day-03-price-imbalances/12-fair-value-gap.md",
+   "difficulty": "Intermediate",
+   "prerequisites": [
+    3,
+    11
+   ],
+   "objective": "Find and record gaps by exact geometry.",
+   "subtopics": [
+    {
+     "name": "Three-candle geometry",
+     "meaning": "Only candles 1 and 3 decide whether a gap exists."
+    },
+    {
+     "name": "Bullish FVG (BISI)",
+     "meaning": "Candle 3’s low is above candle 1’s high."
+    },
+    {
+     "name": "Bearish FVG (SIBI)",
+     "meaning": "Candle 3’s high is below candle 1’s low."
+    },
+    {
+     "name": "Gap boundaries",
+     "meaning": "The two wick prices that mark the gap’s edges."
+    },
+    {
+     "name": "Consequent encroachment",
+     "meaning": "The gap’s 50% line."
+    },
+    {
+     "name": "Minimum gap size",
+     "meaning": "Ignore gaps too small to matter, by a fixed ATR rule."
+    },
+    {
+     "name": "Fresh, partial or full fill",
+     "meaning": "Track how much of the gap price has revisited."
+    },
+    {
+     "name": "Gaps that never fill",
+     "meaning": "Strong trends can leave gaps open for good."
+    },
+    {
+     "name": "Expiry and invalidation",
+     "meaning": "Decide when a gap is too old or broken."
+    }
+   ],
+   "book_subtopics": [
+    "Three-candle geometry",
+    "Bullish FVG (BISI)",
+    "Bearish FVG (SIBI)",
+    "Gap boundaries",
+    "Consequent encroachment",
+    "Minimum gap size",
+    "Fresh, partial or full fill",
+    "Gaps that never fill",
+    "Expiry and invalidation"
+   ],
+   "book_evidence": "BC",
+   "mechanism": "A fast middle candle leaves a space between the wicks of the first and third candles.",
+   "xauusd_application": "Gold news candles leave wide gaps that behave differently from quiet-session gaps.",
+   "timeframes": "H4, H1, M15 and M5.",
+   "identification": [
+    "Three finished candles",
+    "Wicks of candles 1 and 3 do not overlap",
+    "Gap width against ATR"
+   ],
+   "rules": [
+    "Mark the gap only after candle 3 closes.",
+    "Ignore gaps smaller than your ATR filter.",
+    "Record untouched, partly filled or filled."
+   ],
+   "validation": "The geometry is exact at candle 3’s close.",
+   "invalidation": "A close through the far edge, by your rule.",
+   "limitations": "“Gap” does not mean that no trading happened there.",
+   "checkpoint": "Mark the edges of 60 gaps with no errors.",
+   "claims": [
+    {
+     "text": "The three-candle shape is exact.",
+     "evidence": "B"
+    },
+    {
+     "text": "Gaps usually fill, or fill profitably.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "ICT",
+    "SSRN"
+   ],
+   "visual_assets": [
+    "topic-12"
+   ],
+   "assignment": "Mark ten gaps on M15. Record: filled, half filled or never filled.",
+   "plain": {
+    "question": "What is a fair value gap?",
+    "answer": "It is a gap left by a fast move across three candles. The wicks of candle 1 and candle 3 do not touch.",
+    "words": [
+     [
+      "FVG",
+      "Fair value gap: the space between candle 1 and candle 3."
+     ],
+     [
+      "Bullish FVG",
+      "Candle 3’s low is above candle 1’s high."
+     ],
+     [
+      "Bearish FVG",
+      "Candle 3’s high is below candle 1’s low."
+     ],
+     [
+      "Midpoint (CE)",
+      "The 50% line of the gap. CE means consequent encroachment."
+     ],
+     [
+      "Filled",
+      "Price has come back through the whole gap."
+     ]
+    ],
+    "watch_out": "Gaps do not have to fill. Some never do.",
+    "evidence": "BC"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.0",
+    "date": "2026-12-24",
+    "note": "First version"
+   }
+  },
+  {
+   "id": 13,
+   "day": 3,
+   "module": 3,
+   "title": "Advanced Imbalance Models",
+   "title_lines": [
+    "Advanced Imbalance Models"
+   ],
+   "file": "day-03-price-imbalances/13-advanced-imbalances.md",
+   "difficulty": "Advanced",
+   "prerequisites": [
+    11,
+    12
+   ],
+   "objective": "Tell the special gap types apart.",
+   "subtopics": [
+    {
+     "name": "Inversion FVG (IFVG)",
+     "meaning": "A gap price closes through, then retests from the other side."
+    },
+    {
+     "name": "Balanced price range (BPR)",
+     "meaning": "The shared area of an up gap and a down gap."
+    },
+    {
+     "name": "Liquidity void",
+     "meaning": "A long one-way stretch with little overlap."
+    },
+    {
+     "name": "Volume imbalance",
+     "meaning": "Bodies do not touch but wicks do; no volume data is used."
+    },
+    {
+     "name": "Opening gaps",
+     "meaning": "A jump between one session’s close and the next open."
+    },
+    {
+     "name": "Stacked FVGs",
+     "meaning": "Several gaps in the same direction."
+    },
+    {
+     "name": "Nested imbalances",
+     "meaning": "A small-timeframe gap inside a larger one."
+    },
+    {
+     "name": "Overlap precedence",
+     "meaning": "A written order for which label wins."
+    },
+    {
+     "name": "Repeated inversions",
+     "meaning": "Gaps failing back and forth usually mean a choppy market."
+    }
+   ],
+   "book_subtopics": [
+    "Inversion FVG (IFVG)",
+    "Balanced price range (BPR)",
+    "Liquidity void",
+    "Volume imbalance",
+    "Opening gaps",
+    "Stacked FVGs",
+    "Nested imbalances",
+    "Overlap precedence",
+    "Repeated inversions"
+   ],
+   "book_evidence": "BC",
+   "mechanism": "Each type combines or changes ordinary gaps by a fixed sequence of events.",
+   "xauusd_application": "Useful for describing messy gold pullbacks, but it adds rules that can overfit.",
+   "timeframes": "H1, M15 and M5.",
+   "identification": [
+    "An existing ordinary gap",
+    "A close through it, or an opposite gap overlapping it",
+    "Bodies that do not touch"
+   ],
+   "rules": [
+    "IFVG: a close through the gap, then a retest.",
+    "BPR: only the shared area of two opposite gaps.",
+    "Apply one label per area."
+   ],
+   "validation": "The full sequence happens in order.",
+   "invalidation": "Price closes back through the area.",
+   "limitations": "More types mean more chances to fit the past.",
+   "checkpoint": "Correctly name four types on 20 examples.",
+   "claims": [
+    {
+     "text": "The types can be defined by geometry.",
+     "evidence": "B"
+    },
+    {
+     "text": "Special gaps work better than ordinary ones.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "ICT",
+    "PBO"
+   ],
+   "visual_assets": [
+    "topic-13"
+   ],
+   "assignment": "Find two inversions and one overlap. If you cannot, that is fine: write down why.",
+   "plain": {
+    "question": "What happens when gaps fail or overlap?",
+    "answer": "Some gaps change job, and some cross each other. Learn these three only after ordinary gaps feel easy.",
+    "words": [
+     [
+      "Inversion (IFVG)",
+      "Price closes through a gap, which may then act from the other side."
+     ],
+     [
+      "Balanced range (BPR)",
+      "The area where an up gap and a down gap overlap."
+     ],
+     [
+      "Volume imbalance",
+      "Two candle bodies do not touch, but their wicks do."
+     ],
+     [
+      "Liquidity void",
+      "A long, fast move with very little trading back and forth."
+     ],
+     [
+      "Stacked gaps",
+      "Several gaps in a row in the same direction."
+     ]
+    ],
+    "watch_out": "“Volume imbalance” does not use volume at all. It is only a candle shape.",
+    "evidence": "BC"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.0",
+    "date": "2026-12-24",
+    "note": "First version"
+   }
+  },
+  {
+   "id": 14,
+   "day": 3,
+   "module": 3,
+   "title": "Order Blocks",
+   "title_lines": [
+    "Order Blocks"
+   ],
+   "file": "day-03-price-imbalances/14-order-blocks.md",
+   "difficulty": "Intermediate",
+   "prerequisites": [
+    5,
+    9,
+    12
+   ],
+   "objective": "Mark order blocks by one fixed rule.",
+   "subtopics": [
+    {
+     "name": "Bullish order block",
+     "meaning": "The last down candle before a strong rise."
+    },
+    {
+     "name": "Bearish order block",
+     "meaning": "The last up candle before a strong fall."
+    },
+    {
+     "name": "Origin-candle selection",
+     "meaning": "A rule for which candle counts."
+    },
+    {
+     "name": "Multi-candle blocks",
+     "meaning": "Several opposite candles treated as one block."
+    },
+    {
+     "name": "Body or full-range zone",
+     "meaning": "Use the body or the full candle, but never switch."
+    },
+    {
+     "name": "Mean threshold (50%)",
+     "meaning": "The block’s 50% line."
+    },
+    {
+     "name": "Qualifying displacement",
+     "meaning": "The move away must meet your strength rule."
+    },
+    {
+     "name": "Fresh or mitigated block",
+     "meaning": "Whether price has returned yet."
+    },
+    {
+     "name": "Block invalidation",
+     "meaning": "A close through the far side ends it."
+    },
+    {
+     "name": "Block qualification",
+     "meaning": "Strong move, broken structure and a clear origin candle, all three."
+    }
+   ],
+   "book_subtopics": [
+    "Bullish order block",
+    "Bearish order block",
+    "Origin-candle selection",
+    "Multi-candle blocks",
+    "Body or full-range zone",
+    "Mean threshold (50%)",
+    "Qualifying displacement",
+    "Fresh or mitigated block",
+    "Block invalidation"
+   ],
+   "book_evidence": "BC",
+   "mechanism": "The block marks where a strong move began. The idea that orders remain there is a guess.",
+   "xauusd_application": "H4 blocks on gold can be wide, which changes the stop distance and size.",
+   "timeframes": "H4, H1, M15 and M5.",
+   "identification": [
+    "A strong move that breaks structure",
+    "The last opposite candle before it",
+    "Whether price has returned"
+   ],
+   "rules": [
+    "Require displacement and a close through structure.",
+    "Use the full candle, high to low, every time.",
+    "Date the block at the confirming candle, not at the block itself."
+   ],
+   "validation": "All conditions are complete at the confirming close.",
+   "invalidation": "A close beyond the far side.",
+   "limitations": "Dating a block too early leaks future information into tests.",
+   "checkpoint": "Mark 30 blocks before seeing any reaction.",
+   "claims": [
+    {
+     "text": "A block can be defined by rule.",
+     "evidence": "B"
+    },
+    {
+     "text": "Unfilled bank orders sit in the block.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "ICT",
+    "LEAK"
+   ],
+   "visual_assets": [
+    "topic-14"
+   ],
+   "assignment": "Mark ten order blocks before you see what happens next. Then record every result, good and bad.",
+   "plain": {
+    "question": "What is an order block?",
+    "answer": "It is the last opposite candle before a strong move that breaks structure. Traders watch to see if price reacts when it returns.",
+    "words": [
+     [
+      "Bullish order block",
+      "The last down candle before a strong rise."
+     ],
+     [
+      "Bearish order block",
+      "The last up candle before a strong fall."
+     ],
+     [
+      "Fresh",
+      "Price has not come back to it yet."
+     ],
+     [
+      "Mitigated",
+      "Price has already returned to it."
+     ],
+     [
+      "Invalid",
+      "Price has closed right through it."
+     ]
+    ],
+    "watch_out": "The name sounds official, but a candle cannot prove that a bank left orders there.",
+    "evidence": "BC"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.1",
+    "date": "2026-12-24",
+    "note": "Added subtopics: Block qualification"
+   }
+  },
+  {
+   "id": 15,
+   "day": 3,
+   "module": 3,
+   "title": "Advanced Block Models",
+   "title_lines": [
+    "Advanced Block Models"
+   ],
+   "file": "day-03-price-imbalances/15-advanced-block-models.md",
+   "difficulty": "Advanced",
+   "prerequisites": [
+    13,
+    14
+   ],
+   "objective": "Separate block types by the order of events.",
+   "subtopics": [
+    {
+     "name": "Breaker block",
+     "meaning": "A failed block that followed a sweep."
+    },
+    {
+     "name": "Mitigation block",
+     "meaning": "A failed block with no sweep first."
+    },
+    {
+     "name": "Rejection block",
+     "meaning": "The wick area at a swing extreme."
+    },
+    {
+     "name": "Propulsion block",
+     "meaning": "A candle that touches an older block and leaves it."
+    },
+    {
+     "name": "Sweep or failure swing",
+     "meaning": "The test that separates breaker from mitigation."
+    },
+    {
+     "name": "Polarity flip",
+     "meaning": "A former ceiling acting as a floor, or the reverse."
+    },
+    {
+     "name": "Failed-block lifecycle",
+     "meaning": "From new, to tested, to failed, to retested."
+    },
+    {
+     "name": "Breaker–FVG overlap",
+     "meaning": "A breaker and a gap in the same place, often called a Unicorn."
+    },
+    {
+     "name": "Redundant-label check",
+     "meaning": "Two names for one area do not count as two reasons."
+    },
+    {
+     "name": "Structural confluence",
+     "meaning": "Different reasons at one price; labels from the same candles are not independent."
+    }
+   ],
+   "book_subtopics": [
+    "Breaker block",
+    "Mitigation block",
+    "Rejection block",
+    "Propulsion block",
+    "Sweep or failure swing",
+    "Polarity flip",
+    "Failed-block lifecycle",
+    "Breaker–FVG overlap",
+    "Redundant-label check"
+   ],
+   "book_evidence": "BC",
+   "mechanism": "A block that fails may act from the other side. The event before the failure decides its name.",
+   "xauusd_application": "Late in a gold trend, failed blocks are common and easy to rename after the fact.",
+   "timeframes": "H1, M15 and M5.",
+   "identification": [
+    "The original block",
+    "Whether a swing was swept first",
+    "A close through the block"
+   ],
+   "rules": [
+    "Breaker: sweep first, then failure.",
+    "Mitigation: no sweep, then failure.",
+    "Fix the label at the failing close."
+   ],
+   "validation": "The sequence is complete before the retest.",
+   "invalidation": "A close back through the area.",
+   "limitations": "Some educators use one name for both types.",
+   "checkpoint": "Write a comparison table whose rules never overlap.",
+   "claims": [
+    {
+     "text": "A sweep separates breaker from mitigation in ICT usage.",
+     "evidence": "B"
+    },
+    {
+     "text": "Failed blocks reverse reliably.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "BREAKER",
+    "ICT"
+   ],
+   "visual_assets": [
+    "topic-15"
+   ],
+   "assignment": "Find one breaker and one mitigation block. Point to the sweep, or the lack of one.",
+   "plain": {
+    "question": "What happens when an order block fails?",
+    "answer": "A failed block may switch sides: an old ceiling becomes a floor. What happened just before gives it its name.",
+    "words": [
+     [
+      "Breaker block",
+      "A failed block where price swept a low or high first."
+     ],
+     [
+      "Mitigation block",
+      "A failed block with no sweep first."
+     ],
+     [
+      "Rejection block",
+      "The long-wick area at a turning point."
+     ],
+     [
+      "Propulsion block",
+      "A candle that touches an older block and then moves away."
+     ],
+     [
+      "Flip",
+      "An area changes from ceiling to floor, or floor to ceiling."
+     ]
+    ],
+    "watch_out": "Do not rename a losing zone just to feel right. Choose the label before you see the result.",
+    "evidence": "BC"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.1",
+    "date": "2026-12-24",
+    "note": "Added subtopics: Structural confluence"
+   }
+  },
+  {
+   "id": 16,
+   "day": 4,
+   "module": 4,
+   "title": "Dealing Range & Relative Valuation",
+   "title_lines": [
+    "Dealing Range &",
+    "Relative Valuation"
+   ],
+   "file": "day-04-market-context/16-dealing-range.md",
+   "difficulty": "Advanced",
+   "prerequisites": [
+    4,
+    8,
+    14
+   ],
+   "objective": "Measure where price sits inside a chosen swing.",
+   "subtopics": [
+    {
+     "name": "Range anchor selection",
+     "meaning": "Pick confirmed swings before measuring."
+    },
+    {
+     "name": "Active range boundaries",
+     "meaning": "The high and low currently in force."
+    },
+    {
+     "name": "Equilibrium (50%)",
+     "meaning": "The halfway price."
+    },
+    {
+     "name": "Premium zone",
+     "meaning": "The upper half of the range."
+    },
+    {
+     "name": "Discount zone",
+     "meaning": "The lower half of the range."
+    },
+    {
+     "name": "Optimal trade entry (OTE)",
+     "meaning": "ICT’s 62–79% pullback area."
+    },
+    {
+     "name": "Fibonacci retracement",
+     "meaning": "Standard percentages measured across a swing."
+    },
+    {
+     "name": "Normalised price location",
+     "meaning": "Where price sits, from 0% to 100%."
+    },
+    {
+     "name": "Range re-anchoring",
+     "meaning": "A rule for when to draw a new range."
+    }
+   ],
+   "book_subtopics": [
+    "Range anchor selection",
+    "Active range boundaries",
+    "Equilibrium (50%)",
+    "Premium zone",
+    "Discount zone",
+    "Optimal trade entry (OTE)",
+    "Fibonacci retracement",
+    "Normalised price location",
+    "Range re-anchoring"
+   ],
+   "book_evidence": "B",
+   "mechanism": "The halfway line splits a swing into upper and lower halves. This is location, not true value.",
+   "xauusd_application": "Stops buyers from chasing gold near the top of its current swing.",
+   "timeframes": "H4 or H1 range; M15 or M5 entries.",
+   "identification": [
+    "Two confirmed swings",
+    "The 50% line",
+    "Current position from 0% to 100%"
+   ],
+   "rules": [
+    "Position = (price – low) ÷ (high – low).",
+    "Above 50% is premium; below is discount.",
+    "Keep the anchors until a close outside."
+   ],
+   "validation": "Anchors were fixed before the pullback.",
+   "invalidation": "A close beyond either anchor.",
+   "limitations": "The 62–79% area is an ICT convention with no proven advantage.",
+   "checkpoint": "Calculate the midpoint and position correctly for 20 ranges.",
+   "claims": [
+    {
+     "text": "The arithmetic is exact.",
+     "evidence": "A"
+    },
+    {
+     "text": "62–79% gives better entries.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "ICT"
+   ],
+   "visual_assets": [
+    "topic-16"
+   ],
+   "assignment": "Draw five ranges and mark the 50% line. Say “premium” or “discount” for the last price in each.",
+   "plain": {
+    "question": "Is gold cheap or expensive right now?",
+    "answer": "Take one clear swing from low to high and split it in half. The top half is premium. The bottom half is discount.",
+    "words": [
+     [
+      "Dealing range",
+      "The swing you choose to measure."
+     ],
+     [
+      "Equilibrium",
+      "The 50% line in the middle."
+     ],
+     [
+      "Premium",
+      "The upper half: relatively expensive."
+     ],
+     [
+      "Discount",
+      "The lower half: relatively cheap."
+     ],
+     [
+      "OTE",
+      "Optimal trade entry: ICT’s 62–79% pullback area."
+     ]
+    ],
+    "watch_out": "Cheap can get cheaper. Being in discount is not a reason to buy by itself.",
+    "evidence": "B"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.0",
+    "date": "2026-12-24",
+    "note": "First version"
+   }
+  },
+  {
+   "id": 17,
+   "day": 4,
+   "module": 4,
+   "title": "Multi-Timeframe Analysis",
+   "title_lines": [
+    "Multi-Timeframe",
+    "Analysis"
+   ],
+   "file": "day-04-market-context/17-multi-timeframe-analysis.md",
+   "difficulty": "Intermediate",
+   "prerequisites": [
+    5,
+    8,
+    16
+   ],
+   "objective": "Use each chart for one job, in a fixed order.",
+   "subtopics": [
+    {
+     "name": "Top-down workflow",
+     "meaning": "Work from large charts to small ones."
+    },
+    {
+     "name": "Timeframe role assignment",
+     "meaning": "Each chart has one job."
+    },
+    {
+     "name": "Higher-timeframe context",
+     "meaning": "Direction and major levels."
+    },
+    {
+     "name": "Setup-timeframe location",
+     "meaning": "The area where a setup may form."
+    },
+    {
+     "name": "Lower-timeframe trigger",
+     "meaning": "The event that allows an entry."
+    },
+    {
+     "name": "Timeframe alignment",
+     "meaning": "All chosen charts support one story."
+    },
+    {
+     "name": "Timeframe conflict rules",
+     "meaning": "What you do when charts disagree."
+    },
+    {
+     "name": "Candle-close discipline",
+     "meaning": "Use only finished candles."
+    },
+    {
+     "name": "Timeframe-hopping control",
+     "meaning": "Do not switch charts to justify a trade."
+    }
+   ],
+   "book_subtopics": [
+    "Top-down workflow",
+    "Timeframe role assignment",
+    "Higher-timeframe context",
+    "Setup-timeframe location",
+    "Lower-timeframe trigger",
+    "Timeframe alignment",
+    "Timeframe conflict rules",
+    "Candle-close discipline",
+    "Timeframe-hopping control"
+   ],
+   "book_evidence": "B",
+   "mechanism": "Every timeframe shows the same trades grouped differently. Larger groups hide noise; smaller ones show detail.",
+   "xauusd_application": "Keeps M1 noise from overruling the H4 picture on gold.",
+   "timeframes": "D1 to M1.",
+   "identification": [
+    "Direction on H4",
+    "Location on H1 or M15",
+    "Trigger on M5 or M1"
+   ],
+   "rules": [
+    "Always start with the largest chart.",
+    "Use finished candles only.",
+    "No trade when direction and trigger disagree."
+   ],
+   "validation": "All three written answers agree.",
+   "invalidation": "A larger-chart close against the idea.",
+   "limitations": "Agreement between charts is not independent evidence; they share the same data.",
+   "checkpoint": "Complete ten top-down sheets with no contradictions.",
+   "claims": [
+    {
+     "text": "Timeframes share the same prices.",
+     "evidence": "A"
+    },
+    {
+     "text": "Alignment improves results.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "ICT",
+    "SSRN"
+   ],
+   "visual_assets": [
+    "topic-17"
+   ],
+   "assignment": "Do five top-down checks. Write one sentence for each chart, always starting with H4.",
+   "plain": {
+    "question": "Which chart should I look at first?",
+    "answer": "Start big and finish small. The big chart gives direction, the middle one gives the place and the small one gives the moment.",
+    "words": [
+     [
+      "D1 / H4",
+      "Daily and four-hour charts: the big picture."
+     ],
+     [
+      "H1 / M15",
+      "One-hour and 15-minute charts: where to pay attention."
+     ],
+     [
+      "M5 / M1",
+      "Five- and one-minute charts: when to act."
+     ],
+     [
+      "Alignment",
+      "The charts tell the same story."
+     ],
+     [
+      "Conflict",
+      "The charts disagree, so you wait."
+     ]
+    ],
+    "watch_out": "Do not jump between charts until one agrees with you.",
+    "evidence": "B"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.0",
+    "date": "2026-12-24",
+    "note": "First version"
+   }
+  },
+  {
+   "id": 18,
+   "day": 4,
+   "module": 4,
+   "title": "Trading Session Architecture",
+   "title_lines": [
+    "Trading Session Architecture"
+   ],
+   "file": "day-04-market-context/18-trading-sessions.md",
+   "difficulty": "Intermediate",
+   "prerequisites": [
+    1,
+    2,
+    7
+   ],
+   "objective": "Convert session times correctly all year.",
+   "subtopics": [
+    {
+     "name": "Asian session",
+     "meaning": "Often quieter; it sets an early range."
+    },
+    {
+     "name": "London session",
+     "meaning": "Activity rises as Europe opens."
+    },
+    {
+     "name": "New York session",
+     "meaning": "US data and COMEX trading add activity."
+    },
+    {
+     "name": "London–New York overlap",
+     "meaning": "Both centres are open together."
+    },
+    {
+     "name": "Opening ranges",
+     "meaning": "The first range after a session opens."
+    },
+    {
+     "name": "ICT kill zones",
+     "meaning": "ICT’s preferred hours; sources disagree on exact times."
+    },
+    {
+     "name": "Benchmark auctions",
+     "meaning": "10:30 and 15:00 London time."
+    },
+    {
+     "name": "COMEX daily break",
+     "meaning": "COMEX pauses for 60 minutes from 17:00 New York time."
+    },
+    {
+     "name": "Rollover spread widening",
+     "meaning": "Broker spreads often widen around the daily rollover."
+    },
+    {
+     "name": "Holiday liquidity",
+     "meaning": "Thin trading on UK, US and Asian holidays."
+    },
+    {
+     "name": "DST calendar changes",
+     "meaning": "UK and US clocks change on different dates."
+    },
+    {
+     "name": "IST time conversion",
+     "meaning": "India stays at UTC+5:30 all year."
+    },
+    {
+     "name": "Session proxies",
+     "meaning": "Session boxes are simple stand-ins; gold trades without one central opening bell."
+    }
+   ],
+   "book_subtopics": [
+    "Asian session",
+    "London session",
+    "New York session",
+    "London–New York overlap",
+    "Opening ranges",
+    "ICT kill zones",
+    "Benchmark auctions",
+    "COMEX daily break",
+    "Rollover spread widening",
+    "Holiday liquidity",
+    "DST calendar changes",
+    "IST time conversion"
+   ],
+   "book_evidence": "AB",
+   "mechanism": "Activity follows working hours, benchmark auctions and data releases in each region.",
+   "xauusd_application": "For a learner in India, the London–New York overlap falls in the evening.",
+   "timeframes": "H1, M15 and M5.",
+   "identification": [
+    "Local opening times",
+    "Summer or winter clocks",
+    "Auction and data times"
+   ],
+   "rules": [
+    "Store times in the local zone, then convert.",
+    "Recheck in March, October and November.",
+    "Mark the COMEX pause and stay out around it."
+   ],
+   "validation": "Your times match the official local schedule.",
+   "invalidation": "A fixed India time used all year.",
+   "limitations": "Session boxes are conventions; gold has no single opening bell.",
+   "checkpoint": "Convert ten times correctly, including changeover weeks.",
+   "claims": [
+    {
+     "text": "LBMA auctions run at 10:30 and 15:00 London.",
+     "evidence": "A"
+    },
+    {
+     "text": "COMEX pauses for an hour from 17:00 New York.",
+     "evidence": "A"
+    },
+    {
+     "text": "Kill zones give better trades.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "LBMA",
+    "CME-FC",
+    "FOMC",
+    "SB",
+    "BLS"
+   ],
+   "visual_assets": [
+    "topic-18"
+   ],
+   "assignment": "Write tonight’s London, New York and overlap times in IST and set alarms.",
+   "plain": {
+    "question": "What time of day does gold move most?",
+    "answer": "Activity usually builds when London opens and is often busiest when London and New York overlap. In India, that is the evening.",
+    "words": [
+     [
+      "Session",
+      "The working hours of one trading region."
+     ],
+     [
+      "Overlap",
+      "When London and New York are both open."
+     ],
+     [
+      "IST",
+      "India Standard Time. It never changes for summer."
+     ],
+     [
+      "Daylight saving",
+      "UK and US clocks move, so your IST times shift by an hour."
+     ],
+     [
+      "Rollover",
+      "The end of the trading day, when spreads often widen."
+     ]
+    ],
+    "watch_out": "Do not memorise one set of times for the whole year. Check them in March, October and November.",
+    "evidence": "AB"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.1",
+    "date": "2026-12-24",
+    "note": "Added subtopics: Session proxies"
+   }
+  },
+  {
+   "id": 19,
+   "day": 4,
+   "module": 4,
+   "title": "Power of Three & Price-Delivery Cycles",
+   "title_lines": [
+    "Power of Three &",
+    "Price-Delivery Cycles"
+   ],
+   "file": "day-04-market-context/19-power-of-three.md",
+   "difficulty": "Advanced",
+   "prerequisites": [
+    9,
+    16,
+    18
+   ],
+   "objective": "Test whether days really follow three phases.",
+   "subtopics": [
+    {
+     "name": "Accumulation phase",
+     "meaning": "A quiet early range."
+    },
+    {
+     "name": "Manipulation phase",
+     "meaning": "A move beyond the range that fails."
+    },
+    {
+     "name": "Distribution phase",
+     "meaning": "The larger move that follows."
+    },
+    {
+     "name": "Daily open reference",
+     "meaning": "The price used to judge above or below."
+    },
+    {
+     "name": "Bullish AMD sequence",
+     "meaning": "Range, dip below, then rise."
+    },
+    {
+     "name": "Bearish AMD sequence",
+     "meaning": "Range, push above, then fall."
+    },
+    {
+     "name": "Weekly cycle template",
+     "meaning": "The same idea stretched over a week."
+    },
+    {
+     "name": "Days that do not conform",
+     "meaning": "Count them; they show how often the model fails."
+    },
+    {
+     "name": "Wyckoff comparison",
+     "meaning": "An older model with similar phases."
+    }
+   ],
+   "book_subtopics": [
+    "Accumulation phase",
+    "Manipulation phase",
+    "Distribution phase",
+    "Daily open reference",
+    "Bullish AMD sequence",
+    "Bearish AMD sequence",
+    "Weekly cycle template",
+    "Days that do not conform",
+    "Wyckoff comparison"
+   ],
+   "book_evidence": "C",
+   "mechanism": "The model says a quiet range is followed by a false move and then the main move.",
+   "xauusd_application": "Often described with an Asian range and a London sweep on gold.",
+   "timeframes": "D1, H1, M15 and M5.",
+   "identification": [
+    "An early range with a set width",
+    "A move beyond one side",
+    "A close back and expansion the other way"
+   ],
+   "rules": [
+    "Define the range hours first.",
+    "Require a sweep by the Topic 9 rule.",
+    "Label every day: fits, does not fit or unclear."
+   ],
+   "validation": "All three phases occur in order on the same day.",
+   "invalidation": "Price leaves the range and does not return.",
+   "limitations": "Very easy to see in hindsight. No independent proof was found.",
+   "checkpoint": "Classify 20 days in a row and report the percentage that fit.",
+   "claims": [
+    {
+     "text": "The phases can be defined.",
+     "evidence": "B"
+    },
+    {
+     "text": "Most gold days follow the model.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "ICT",
+    "SSRN"
+   ],
+   "visual_assets": [
+    "topic-19"
+   ],
+   "assignment": "Look at 20 days in a row. Tick “fits” or “does not fit”, then count.",
+   "plain": {
+    "question": "Does the trading day follow a pattern?",
+    "answer": "One popular idea says a day has three parts: a quiet start, a false move, and then the real move. Many days do not fit.",
+    "words": [
+     [
+      "Accumulation",
+      "The quiet, sideways start."
+     ],
+     [
+      "Manipulation",
+      "ICT’s name for the false move. It is not proof of cheating."
+     ],
+     [
+      "Distribution",
+      "The larger move that follows."
+     ],
+     [
+      "AMD",
+      "The three parts together, also called the Power of Three."
+     ],
+     [
+      "Daily open",
+      "The price where the day began."
+     ]
+    ],
+    "watch_out": "If you look for this pattern hard enough, you will see it everywhere. Count the days it fails.",
+    "evidence": "C"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.0",
+    "date": "2026-12-24",
+    "note": "First version"
+   }
+  },
+  {
+   "id": 20,
+   "day": 4,
+   "module": 4,
+   "title": "Gold Macroeconomics & Intermarket Analysis",
+   "title_lines": [
+    "Gold Macroeconomics &",
+    "Intermarket Analysis"
+   ],
+   "file": "day-04-market-context/20-gold-macroeconomics.md",
+   "difficulty": "Advanced",
+   "prerequisites": [
+    1,
+    2,
+    18
+   ],
+   "objective": "Prepare for news and know the main drivers.",
+   "subtopics": [
+    {
+     "name": "US dollar index (DXY)",
+     "meaning": "Measures the dollar against six major currencies."
+    },
+    {
+     "name": "Nominal Treasury yields",
+     "meaning": "Ordinary government bond yields."
+    },
+    {
+     "name": "Real yields (TIPS)",
+     "meaning": "Yields after expected inflation."
+    },
+    {
+     "name": "Fed policy expectations",
+     "meaning": "What markets expect the Fed to do next."
+    },
+    {
+     "name": "CPI and PCE inflation",
+     "meaning": "Two measures of US price growth."
+    },
+    {
+     "name": "Nonfarm payrolls (NFP)",
+     "meaning": "The monthly US jobs report."
+    },
+    {
+     "name": "FOMC decisions",
+     "meaning": "US interest-rate decisions and guidance."
+    },
+    {
+     "name": "Surprise versus consensus",
+     "meaning": "The gap between the result and the forecast moves price."
+    },
+    {
+     "name": "Central-bank and ETF demand",
+     "meaning": "Slow-moving buying that can support prices."
+    },
+    {
+     "name": "Geopolitical risk",
+     "meaning": "Sudden events that raise demand for safety."
+    },
+    {
+     "name": "Shifting correlations",
+     "meaning": "Relationships that strengthen, fade or reverse."
+    }
+   ],
+   "book_subtopics": [
+    "US dollar index (DXY)",
+    "Nominal Treasury yields",
+    "Real yields (TIPS)",
+    "Fed policy expectations",
+    "CPI and PCE inflation",
+    "Nonfarm payrolls (NFP)",
+    "FOMC decisions",
+    "Surprise versus consensus",
+    "Central-bank and ETF demand",
+    "Geopolitical risk",
+    "Shifting correlations"
+   ],
+   "book_evidence": "A",
+   "mechanism": "Gold pays no interest, so real yields affect its appeal. It is priced in dollars and is also bought for safety.",
+   "xauusd_application": "A clean chart setup can be overrun by a surprise US release.",
+   "timeframes": "D1 and H4 for background; M15 and M5 around events.",
+   "identification": [
+    "This week’s scheduled releases",
+    "Direction of real yields and the dollar",
+    "Consensus forecast"
+   ],
+   "rules": [
+    "Write the event list every week.",
+    "No new simulated trades close to major releases.",
+    "Record the surprise, not only the number."
+   ],
+   "validation": "Your calendar matches official release times.",
+   "invalidation": "A trade idea based on one fixed relationship.",
+   "limitations": "Relationships change over time; past links can fail.",
+   "checkpoint": "Write nine short event notes: three CPI, three NFP, three FOMC.",
+   "claims": [
+    {
+     "text": "Real rates, inflation expectations and pessimism are studied drivers.",
+     "evidence": "A"
+    },
+    {
+     "text": "The links are stable enough to trade alone.",
+     "evidence": "C"
+    },
+    {
+     "text": "US CPI and jobs reports are normally scheduled for 08:30 New York time.",
+     "evidence": "A"
+    }
+   ],
+   "sources": [
+    "CHIFED",
+    "DFII",
+    "FOMC",
+    "CFTC",
+    "BLS"
+   ],
+   "visual_assets": [
+    "topic-20"
+   ],
+   "assignment": "Find this week’s CPI, NFP or FOMC times. Convert them to IST and mark them “no new trades”.",
+   "plain": {
+    "question": "What news and economics move gold?",
+    "answer": "Gold pays no interest and is priced in dollars. So interest rates, the dollar and surprise news all matter, but never in a fixed way.",
+    "words": [
+     [
+      "Real yield",
+      "Interest earned after allowing for inflation."
+     ],
+     [
+      "DXY",
+      "An index of the US dollar against other major currencies."
+     ],
+     [
+      "CPI",
+      "A monthly report on US consumer prices."
+     ],
+     [
+      "NFP",
+      "A monthly report on US jobs."
+     ],
+     [
+      "FOMC",
+      "The Federal Reserve group that sets US interest rates."
+     ]
+    ],
+    "watch_out": "“Dollar down means gold up” is a tendency, not a rule. Sometimes both rise together.",
+    "evidence": "A"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.1",
+    "date": "2026-12-24",
+    "note": "Added the official BLS schedule"
+   }
+  },
+  {
+   "id": 21,
+   "day": 5,
+   "module": 5,
+   "title": "Directional Bias Framework",
+   "title_lines": [
+    "Directional Bias Framework"
+   ],
+   "file": "day-05-execution-models/21-directional-bias.md",
+   "difficulty": "Advanced",
+   "prerequisites": [
+    5,
+    8,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "objective": "Write a view with a price that cancels it.",
+   "subtopics": [
+    {
+     "name": "Draw on liquidity",
+     "meaning": "The level you think price may reach next."
+    },
+    {
+     "name": "Bullish scenario",
+     "meaning": "What must happen for the up case."
+    },
+    {
+     "name": "Bearish scenario",
+     "meaning": "What must happen for the down case."
+    },
+    {
+     "name": "Neutral or stand-down state",
+     "meaning": "No clear case, so no trade."
+    },
+    {
+     "name": "Evidence alignment score",
+     "meaning": "Count how many checks agree."
+    },
+    {
+     "name": "Conflicting-signal rules",
+     "meaning": "Which check wins when they disagree."
+    },
+    {
+     "name": "Written bias invalidation",
+     "meaning": "The price that cancels the bias."
+    },
+    {
+     "name": "Pre-session bias routine",
+     "meaning": "The same steps before every session."
+    },
+    {
+     "name": "Bias revision log",
+     "meaning": "A record of each change and its reason."
+    }
+   ],
+   "book_subtopics": [
+    "Draw on liquidity",
+    "Bullish scenario",
+    "Bearish scenario",
+    "Neutral or stand-down state",
+    "Evidence alignment score",
+    "Conflicting-signal rules",
+    "Written bias invalidation",
+    "Pre-session bias routine",
+    "Bias revision log"
+   ],
+   "book_evidence": "BC",
+   "mechanism": "A written view limits you to one side and shows later whether you were right for the right reason.",
+   "xauusd_application": "Prevents flipping between long and short during fast gold sessions.",
+   "timeframes": "D1, H4, H1 and M15.",
+   "identification": [
+    "Main structure",
+    "Position in the range",
+    "Nearest target and planned events"
+   ],
+   "rules": [
+    "Choose up, down or neutral before the session.",
+    "Write one cancelling price.",
+    "Go neutral when fewer than four of five checks agree."
+   ],
+   "validation": "Price moves towards the target before the cancelling price.",
+   "invalidation": "A close beyond the cancelling price.",
+   "limitations": "The four-of-five rule is a discipline aid, not a tested filter.",
+   "checkpoint": "Complete ten dated bias sheets with cancelling prices.",
+   "claims": [
+    {
+     "text": "Writing plans first reduces hindsight.",
+     "evidence": "B"
+    },
+    {
+     "text": "This bias method predicts gold.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "ICT",
+    "DFII"
+   ],
+   "visual_assets": [
+    "topic-21"
+   ],
+   "assignment": "Write a bias for five past sessions before you replay them. Include the “wrong” price each time.",
+   "plain": {
+    "question": "What do I expect today, and what would prove me wrong?",
+    "answer": "Before the session, choose one: up, down or no opinion. Then write the price that would prove you wrong.",
+    "words": [
+     [
+      "Bias",
+      "Your expected direction. It is not a promise."
+     ],
+     [
+      "Draw on liquidity",
+      "The level you think price may head towards."
+     ],
+     [
+      "Scenario",
+      "“If this happens, then I will do that.”"
+     ],
+     [
+      "Invalidation",
+      "The price that says your idea is wrong."
+     ],
+     [
+      "Neutral",
+      "No clear view, so no trade. This is a good answer."
+     ]
+    ],
+    "watch_out": "Do not change your bias because of one candle. Change it only at your written price.",
+    "evidence": "BC"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.0",
+    "date": "2026-12-24",
+    "note": "First version"
+   }
+  },
+  {
+   "id": 22,
+   "day": 5,
+   "module": 5,
+   "title": "SMC Reversal Model",
+   "title_lines": [
+    "SMC Reversal Model"
+   ],
+   "file": "day-05-execution-models/22-reversal-model.md",
+   "difficulty": "Advanced",
+   "prerequisites": [
+    9,
+    12,
+    14,
+    21
+   ],
+   "objective": "Define a complete reversal setup in order.",
+   "subtopics": [
+    {
+     "name": "Reversal location filter",
+     "meaning": "Only look near levels you marked earlier."
+    },
+    {
+     "name": "External sweep first",
+     "meaning": "An outside level must be swept before anything else."
+    },
+    {
+     "name": "Opposing displacement",
+     "meaning": "A strong move the other way."
+    },
+    {
+     "name": "MSS confirmation gate",
+     "meaning": "A close that breaks structure."
+    },
+    {
+     "name": "Retracement entry zone",
+     "meaning": "The gap or block where you would enter."
+    },
+    {
+     "name": "Stop beyond swept extreme",
+     "meaning": "The stop goes past the sweep’s far point."
+    },
+    {
+     "name": "Opposing-pool target",
+     "meaning": "Aim for the nearest level on the other side."
+    },
+    {
+     "name": "Missed-entry rule",
+     "meaning": "If price leaves without you, let it go."
+    },
+    {
+     "name": "Failed-reversal criteria",
+     "meaning": "Conditions that cancel the setup."
+    }
+   ],
+   "book_subtopics": [
+    "Reversal location filter",
+    "External sweep first",
+    "Opposing displacement",
+    "MSS confirmation gate",
+    "Retracement entry zone",
+    "Stop beyond swept extreme",
+    "Opposing-pool target",
+    "Missed-entry rule",
+    "Failed-reversal criteria"
+   ],
+   "book_evidence": "BC",
+   "mechanism": "The idea: a failed push followed by a strong opposite break may mark a turn.",
+   "xauusd_application": "Looks for turns only at gold levels marked in advance.",
+   "timeframes": "H1 or M15 context; M5 or M1 trigger.",
+   "identification": [
+    "A swept outside level",
+    "A strong break the other way",
+    "A gap or block to return to"
+   ],
+   "rules": [
+    "All four steps, in order.",
+    "Stop beyond the sweep’s far point.",
+    "Cancel if the far point trades again before entry."
+   ],
+   "validation": "The full sequence completes before entry.",
+   "invalidation": "A trade beyond the sweep’s far point.",
+   "limitations": "A large test of rule-based SMC on gold found no benefit from entry timing.",
+   "checkpoint": "Apply one frozen version to 25 setups and 25 sweep-only cases.",
+   "claims": [
+    {
+     "text": "The sequence can be written as rules.",
+     "evidence": "B"
+    },
+    {
+     "text": "The setup is profitable after costs.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "SSRN",
+    "FALS",
+    "ICT"
+   ],
+   "visual_assets": [
+    "topic-22"
+   ],
+   "assignment": "Find ten possible reversals in replay. Tick the steps for each and count how many had all four.",
+   "plain": {
+    "question": "How do I plan a possible turning point?",
+    "answer": "Wait for four things in order: a sweep, a strong shift, a pullback into a zone, and a clear target.",
+    "words": [
+     [
+      "Reversal",
+      "Price turns and goes the other way."
+     ],
+     [
+      "Step 1: sweep",
+      "Price crosses an important level and closes back."
+     ],
+     [
+      "Step 2: shift",
+      "A strong move breaks structure the other way."
+     ],
+     [
+      "Step 3: pullback",
+      "Price returns to a gap or block."
+     ],
+     [
+      "Step 4: plan",
+      "Stop beyond the sweep; target the opposite level."
+     ]
+    ],
+    "watch_out": "If one step is missing, there is no setup. Do not enter straight after the sweep.",
+    "evidence": "BC"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.0",
+    "date": "2026-12-24",
+    "note": "First version"
+   }
+  },
+  {
+   "id": 23,
+   "day": 5,
+   "module": 5,
+   "title": "SMC Continuation Model",
+   "title_lines": [
+    "SMC Continuation Model"
+   ],
+   "file": "day-05-execution-models/23-continuation-model.md",
+   "difficulty": "Advanced",
+   "prerequisites": [
+    5,
+    14,
+    16,
+    21
+   ],
+   "objective": "Define a complete trend-following setup.",
+   "subtopics": [
+    {
+     "name": "Established trend condition",
+     "meaning": "The larger chart must already trend."
+    },
+    {
+     "name": "Continuation BOS",
+     "meaning": "A close past the last swing with the trend."
+    },
+    {
+     "name": "Corrective retracement",
+     "meaning": "A move back towards your zone."
+    },
+    {
+     "name": "Protected-swing hold",
+     "meaning": "The protected swing must not break."
+    },
+    {
+     "name": "Trend-aligned zone",
+     "meaning": "A gap or block in the trend’s direction."
+    },
+    {
+     "name": "Continuation trigger",
+     "meaning": "A small-chart break back with the trend."
+    },
+    {
+     "name": "Stop behind the pullback",
+     "meaning": "The stop goes beyond the pullback’s far point."
+    },
+    {
+     "name": "Next external objective",
+     "meaning": "The next outside level ahead."
+    },
+    {
+     "name": "Late-trend filter",
+     "meaning": "Avoid joining after many legs."
+    }
+   ],
+   "book_subtopics": [
+    "Established trend condition",
+    "Continuation BOS",
+    "Corrective retracement",
+    "Protected-swing hold",
+    "Trend-aligned zone",
+    "Continuation trigger",
+    "Stop behind the pullback",
+    "Next external objective",
+    "Late-trend filter"
+   ],
+   "book_evidence": "BC",
+   "mechanism": "The idea: a trend that keeps its protected level may continue after a rest.",
+   "xauusd_application": "Useful to compare with a simple moving-average pullback on gold.",
+   "timeframes": "H4 or H1 context; M15 or M5 trigger.",
+   "identification": [
+    "A clear larger trend",
+    "A recent break with it",
+    "A pullback that holds"
+   ],
+   "rules": [
+    "Require the protected swing to hold.",
+    "Enter only from a marked zone.",
+    "Stop beyond the pullback’s far point."
+   ],
+   "validation": "The protected level holds and price breaks onward.",
+   "invalidation": "A close beyond the protected level.",
+   "limitations": "Trend filters can look good simply because gold rose in the test period.",
+   "checkpoint": "Compare 25 setups with 25 plain trend pullbacks.",
+   "claims": [
+    {
+     "text": "The sequence can be written as rules.",
+     "evidence": "B"
+    },
+    {
+     "text": "The zone adds value beyond the trend itself.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "SSRN",
+    "FALS"
+   ],
+   "visual_assets": [
+    "topic-23"
+   ],
+   "assignment": "Find ten pullbacks in a trend. Mark which kept the protected level and which broke it.",
+   "plain": {
+    "question": "How do I join a trend that already exists?",
+    "answer": "Let price break with the trend, wait for it to come back a little, then look for it to continue.",
+    "words": [
+     [
+      "Continuation",
+      "The trend carries on after a rest."
+     ],
+     [
+      "Step 1: trend",
+      "The bigger chart has a clear direction."
+     ],
+     [
+      "Step 2: break",
+      "Price makes a BOS with the trend."
+     ],
+     [
+      "Step 3: pullback",
+      "Price returns to a zone but keeps its protected level."
+     ],
+     [
+      "Step 4: resume",
+      "A small-chart break shows the trend moving again."
+     ]
+    ],
+    "watch_out": "Do not chase. If price has already run far from your zone, let it go.",
+    "evidence": "BC"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.0",
+    "date": "2026-12-24",
+    "note": "First version"
+   }
+  },
+  {
+   "id": 24,
+   "day": 5,
+   "module": 5,
+   "title": "Advanced ICT Setup Models",
+   "title_lines": [
+    "Advanced ICT Setup Models"
+   ],
+   "file": "day-05-execution-models/24-advanced-ict-models.md",
+   "difficulty": "Professional",
+   "prerequisites": [
+    13,
+    15,
+    19,
+    22,
+    23
+   ],
+   "objective": "Break famous setups into parts you already know.",
+   "subtopics": [
+    {
+     "name": "ICT 2022 model",
+     "meaning": "Sweep, structure shift, then a gap entry."
+    },
+    {
+     "name": "Silver Bullet window",
+     "meaning": "A gap entry inside one of three fixed New York hours."
+    },
+    {
+     "name": "Turtle Soup",
+     "meaning": "A failed break of an earlier high or low."
+    },
+    {
+     "name": "Judas Swing",
+     "meaning": "A false move soon after a session opens."
+    },
+    {
+     "name": "SMT divergence",
+     "meaning": "Two related markets disagree at a high or low."
+    },
+    {
+     "name": "Market-maker buy model",
+     "meaning": "ICT’s full down-then-up cycle."
+    },
+    {
+     "name": "Market-maker sell model",
+     "meaning": "ICT’s full up-then-down cycle."
+    },
+    {
+     "name": "Model component breakdown",
+     "meaning": "List the basic parts inside each named setup."
+    },
+    {
+     "name": "Added-filter testing",
+     "meaning": "Test whether an added rule improves results."
+    }
+   ],
+   "book_subtopics": [
+    "ICT 2022 model",
+    "Silver Bullet window",
+    "Turtle Soup",
+    "Judas Swing",
+    "SMT divergence",
+    "Market-maker buy model",
+    "Market-maker sell model",
+    "Model component breakdown",
+    "Added-filter testing"
+   ],
+   "book_evidence": "C",
+   "mechanism": "Named setups add a clock, a second market or a story to the same few building blocks.",
+   "xauusd_application": "The 10–11 AM New York window overlaps the LBMA afternoon auction when the UK–US gap is five hours.",
+   "timeframes": "H1, M15, M5 and M1.",
+   "identification": [
+    "Which basic parts are present",
+    "Any time window",
+    "Any second market used"
+   ],
+   "rules": [
+    "Write each setup as a list of basic parts.",
+    "Use New York time for Silver Bullet windows.",
+    "Test the added rule against the simpler version."
+   ],
+   "validation": "The written parts and time are all present.",
+   "invalidation": "Any part missing or undefined.",
+   "limitations": "No audited results for these setups were found in the sources reviewed.",
+   "checkpoint": "Write exact rules for two setups and circle every extra filter.",
+   "claims": [
+    {
+     "text": "Silver Bullet uses three fixed New York hours.",
+     "evidence": "B"
+    },
+    {
+     "text": "Named setups beat simpler ones.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "SB",
+    "ICT",
+    "PBO"
+   ],
+   "visual_assets": [
+    "topic-24"
+   ],
+   "assignment": "Pick one setup and write its ingredients. Cross out anything you cannot define exactly.",
+   "plain": {
+    "question": "Are the famous ICT setups something new?",
+    "answer": "Mostly no. They are recipes made from pieces you already know, with a time or an extra check added.",
+    "words": [
+     [
+      "ICT 2022 model",
+      "Sweep, then a shift, then an entry at a gap."
+     ],
+     [
+      "Silver Bullet",
+      "A gap entry allowed only in a set one-hour window."
+     ],
+     [
+      "Turtle Soup",
+      "Trading a failed break of an old high or low."
+     ],
+     [
+      "Judas Swing",
+      "A false move soon after a session opens."
+     ],
+     [
+      "SMT divergence",
+      "Gold and a related market, such as silver, disagree at a high or low."
+     ]
+    ],
+    "watch_out": "A famous name does not make a setup work. Test it like any other idea.",
+    "evidence": "C"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.0",
+    "date": "2026-12-24",
+    "note": "First version"
+   }
+  },
+  {
+   "id": 25,
+   "day": 5,
+   "module": 5,
+   "title": "Trade Execution Architecture",
+   "title_lines": [
+    "Trade Execution Architecture"
+   ],
+   "file": "day-05-execution-models/25-trade-execution.md",
+   "difficulty": "Advanced",
+   "prerequisites": [
+    2,
+    18,
+    20,
+    21,
+    22,
+    23,
+    24
+   ],
+   "objective": "Turn a setup into a complete practice order.",
+   "subtopics": [
+    {
+     "name": "Setup qualification list",
+     "meaning": "Every box ticked before an order."
+    },
+    {
+     "name": "Limit or confirmation entry",
+     "meaning": "Enter at a price, or wait for proof."
+    },
+    {
+     "name": "Order-type selection",
+     "meaning": "Match the order to the plan."
+    },
+    {
+     "name": "Bid–ask trigger side",
+     "meaning": "Sell stops use the bid; buy stops, including stops on shorts, use the ask."
+    },
+    {
+     "name": "Volatility-buffered stop",
+     "meaning": "Add space for normal noise."
+    },
+    {
+     "name": "Spread and slippage limits",
+     "meaning": "The most cost you will accept."
+    },
+    {
+     "name": "Minimum reward-to-risk",
+     "meaning": "The least reward you accept for the risk."
+    },
+    {
+     "name": "Pending-order expiry",
+     "meaning": "When an unfilled order is cancelled."
+    },
+    {
+     "name": "News stand-down window",
+     "meaning": "No new trades around major releases."
+    },
+    {
+     "name": "No-trade conditions",
+     "meaning": "A written list of times to stay out."
+    }
+   ],
+   "book_subtopics": [
+    "Setup qualification list",
+    "Limit or confirmation entry",
+    "Order-type selection",
+    "Bid–ask trigger side",
+    "Volatility-buffered stop",
+    "Spread and slippage limits",
+    "Minimum reward-to-risk",
+    "Pending-order expiry",
+    "News stand-down window",
+    "No-trade conditions"
+   ],
+   "book_evidence": "AB",
+   "mechanism": "The plan meets real costs here: spread, slippage and missed fills.",
+   "xauusd_application": "Stops on short gold trades are triggered by the ask, which a bid chart does not show.",
+   "timeframes": "M15, M5 and M1.",
+   "identification": [
+    "Entry, stop and target",
+    "Current spread",
+    "Time to the next release"
+   ],
+   "rules": [
+    "No order with an empty box.",
+    "Add the spread to stops on short trades.",
+    "Cancel unfilled orders at the written time."
+   ],
+   "validation": "The practice fill is within your cost limit.",
+   "invalidation": "Any missing field or a spread above the limit.",
+   "limitations": "Demo fills are often better than real ones.",
+   "checkpoint": "Complete 20 tickets with every field filled in.",
+   "claims": [
+    {
+     "text": "A stop order does not guarantee its price.",
+     "evidence": "A"
+    },
+    {
+     "text": "Buy orders fill at the ask.",
+     "evidence": "A"
+    },
+    {
+     "text": "Confirmation entries are better than limit entries.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "CME",
+    "SSRN"
+   ],
+   "visual_assets": [
+    "topic-25"
+   ],
+   "assignment": "Fill in ten practice tickets on a demo account. If one box is empty, do not place the trade.",
+   "plain": {
+    "question": "How do I turn an idea into an order?",
+    "answer": "Write five things before you press anything: entry, stop, target, size and when you will cancel.",
+    "words": [
+     [
+      "Entry",
+      "The price where you want to get in."
+     ],
+     [
+      "Stop",
+      "The price where you get out if you are wrong."
+     ],
+     [
+      "Target",
+      "The price where you plan to take profit."
+     ],
+     [
+      "Slippage",
+      "You are filled at a worse price than you expected."
+     ],
+     [
+      "Reward-to-risk",
+      "How much you could make for each $1 you risk."
+     ]
+    ],
+    "watch_out": "A stop does not guarantee your exit price. In fast markets, the loss can be larger.",
+    "evidence": "AB"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.0",
+    "date": "2026-12-24",
+    "note": "First version"
+   }
+  },
+  {
+   "id": 26,
+   "day": 6,
+   "module": 6,
+   "title": "Risk Management & Position Sizing",
+   "title_lines": [
+    "Risk Management &",
+    "Position Sizing"
+   ],
+   "file": "day-06-professional-systems/26-risk-management.md",
+   "difficulty": "Intermediate",
+   "prerequisites": [
+    1,
+    2,
+    25
+   ],
+   "objective": "Calculate size from risk, using your broker’s numbers.",
+   "subtopics": [
+    {
+     "name": "Contract specifications",
+     "meaning": "Ounces per lot, tick size and limits, from your broker."
+    },
+    {
+     "name": "Tick size and value",
+     "meaning": "The smallest move and what it is worth."
+    },
+    {
+     "name": "Risk per trade",
+     "meaning": "A small fixed share of the account."
+    },
+    {
+     "name": "Stop distance in dollars",
+     "meaning": "Entry price minus stop price."
+    },
+    {
+     "name": "Position-size formula",
+     "meaning": "Cash risk divided by stop distance times contract size."
+    },
+    {
+     "name": "Leverage and margin",
+     "meaning": "Borrowed size and the deposit it needs."
+    },
+    {
+     "name": "Notional exposure",
+     "meaning": "The full value of the gold you control."
+    },
+    {
+     "name": "Swap and financing cost",
+     "meaning": "The daily cost of holding overnight."
+    },
+    {
+     "name": "Correlated exposure",
+     "meaning": "Several trades that are really one bet."
+    },
+    {
+     "name": "Daily and weekly loss limits",
+     "meaning": "Hard limits that end your day or week."
+    },
+    {
+     "name": "Drawdown and risk of ruin",
+     "meaning": "How deep losses go, and the chance of not recovering."
+    },
+    {
+     "name": "Planned risk-to-reward",
+     "meaning": "Compare the planned loss with the planned gain before entry."
+    }
+   ],
+   "book_subtopics": [
+    "Contract specifications",
+    "Tick size and value",
+    "Risk per trade",
+    "Stop distance in dollars",
+    "Position-size formula",
+    "Leverage and margin",
+    "Notional exposure",
+    "Swap and financing cost",
+    "Correlated exposure",
+    "Daily and weekly loss limits",
+    "Drawdown and risk of ruin"
+   ],
+   "book_evidence": "A",
+   "mechanism": "Loss = size × contract size × stop distance. Fix the loss first and solve for size.",
+   "xauusd_application": "Contract sizes for XAUUSD differ, so a copied lot size can be badly wrong.",
+   "timeframes": "Every timeframe.",
+   "identification": [
+    "Ounces per lot",
+    "Smallest lot step",
+    "Account currency"
+   ],
+   "rules": [
+    "Size = cash risk ÷ ((stop distance + costs) × contract size).",
+    "Round down to the lot step.",
+    "If the smallest lot risks too much, do not trade."
+   ],
+   "validation": "The recalculated loss is within your limit.",
+   "invalidation": "Unverified contract details.",
+   "limitations": "Gaps and slippage can make the loss larger than planned.",
+   "checkpoint": "20 sizing problems with 100% correct.",
+   "claims": [
+    {
+     "text": "The formula is arithmetic.",
+     "evidence": "A"
+    },
+    {
+     "text": "0.5% is the best risk level.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "CME",
+    "CME-FC"
+   ],
+   "visual_assets": [
+    "topic-26"
+   ],
+   "assignment": "Find your broker’s contract size. Then work out the lot size for $5, $10 and $20 stops.",
+   "plain": {
+    "question": "How much should I trade?",
+    "answer": "Decide how much money you can lose first. Then let the stop distance decide the size. Never do it the other way round.",
+    "words": [
+     [
+      "Risk per trade",
+      "The most you accept losing on one trade."
+     ],
+     [
+      "Lot",
+      "Your broker’s trading unit. Check how many ounces it holds."
+     ],
+     [
+      "Leverage",
+      "Borrowed size. It makes losses bigger too."
+     ],
+     [
+      "Margin",
+      "The deposit your broker holds while a trade is open."
+     ],
+     [
+      "Drawdown",
+      "How far your account has fallen from its highest point."
+     ]
+    ],
+    "watch_out": "Do not copy lot sizes from the internet. Contract size differs between brokers.",
+    "evidence": "A"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.1",
+    "date": "2026-12-24",
+    "note": "Added subtopics: Planned risk-to-reward"
+   }
+  },
+  {
+   "id": 27,
+   "day": 6,
+   "module": 6,
+   "title": "Trade Management & Exit Optimization",
+   "title_lines": [
+    "Trade Management &",
+    "Exit Optimization"
+   ],
+   "file": "day-06-professional-systems/27-trade-management.md",
+   "difficulty": "Professional",
+   "prerequisites": [
+    22,
+    23,
+    26
+   ],
+   "objective": "Choose and compare exits fairly.",
+   "subtopics": [
+    {
+     "name": "Initial risk unit (1R)",
+     "meaning": "The amount lost if the first stop is hit."
+    },
+    {
+     "name": "Fixed R-multiple exit",
+     "meaning": "Leave at a set multiple of risk."
+    },
+    {
+     "name": "Liquidity-based exit",
+     "meaning": "Leave at a marked level."
+    },
+    {
+     "name": "Partial profit-taking",
+     "meaning": "Close part and keep part."
+    },
+    {
+     "name": "Break-even rules",
+     "meaning": "When, if ever, the stop moves to entry."
+    },
+    {
+     "name": "Structural trailing stop",
+     "meaning": "The stop follows confirmed swings."
+    },
+    {
+     "name": "Volatility trailing stop",
+     "meaning": "The stop follows by a multiple of ATR."
+    },
+    {
+     "name": "Time-based exit",
+     "meaning": "Leave after a set time."
+    },
+    {
+     "name": "Pre-event exit",
+     "meaning": "Leave before scheduled news."
+    },
+    {
+     "name": "Never widen a stop",
+     "meaning": "A stop may tighten, never loosen."
+    }
+   ],
+   "book_subtopics": [
+    "Initial risk unit (1R)",
+    "Fixed R-multiple exit",
+    "Liquidity-based exit",
+    "Partial profit-taking",
+    "Break-even rules",
+    "Structural trailing stop",
+    "Volatility trailing stop",
+    "Time-based exit",
+    "Pre-event exit",
+    "Never widen a stop"
+   ],
+   "book_evidence": "AB",
+   "mechanism": "Exits change the shape of results: many small wins, or fewer large ones.",
+   "xauusd_application": "Gold’s swings can hit a tight break-even stop before a planned move.",
+   "timeframes": "M5, M15 and H1.",
+   "identification": [
+    "Initial stop and 1R",
+    "Exit rule chosen",
+    "Events before the target"
+   ],
+   "rules": [
+    "Write the exit before entry.",
+    "Never loosen a stop.",
+    "Test exits on the same entries."
+   ],
+   "validation": "The exit followed the written rule.",
+   "invalidation": "Any unplanned change.",
+   "limitations": "An exit cannot turn a poor entry method into a good one.",
+   "checkpoint": "A net-R comparison of three exits on 30 identical entries.",
+   "claims": [
+    {
+     "text": "Traders tend to sell winners early and keep losers.",
+     "evidence": "A"
+    },
+    {
+     "text": "Break-even stops always help.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "ODEAN",
+    "SSRN"
+   ],
+   "visual_assets": [
+    "topic-27"
+   ],
+   "assignment": "Replay 20 trades twice: once with a fixed 2R target, once with a trailing stop. Compare totals in R.",
+   "plain": {
+    "question": "When do I get out?",
+    "answer": "Choose your exit before you enter. Then compare different exits on the same trades to learn which suits your method.",
+    "words": [
+     [
+      "1R",
+      "The amount you risked. If you risk $50, then 1R is $50."
+     ],
+     [
+      "Partial",
+      "Closing part of the trade and keeping the rest."
+     ],
+     [
+      "Break-even stop",
+      "Moving your stop to the entry price."
+     ],
+     [
+      "Trailing stop",
+      "A stop that follows price as it moves your way."
+     ],
+     [
+      "Time exit",
+      "Closing because time is up, not because of price."
+     ]
+    ],
+    "watch_out": "Never move your stop further away to avoid a loss.",
+    "evidence": "AB"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.0",
+    "date": "2026-12-24",
+    "note": "First version"
+   }
+  },
+  {
+   "id": 28,
+   "day": 6,
+   "module": 6,
+   "title": "Quantitative Backtesting & Validation",
+   "title_lines": [
+    "Quantitative Backtesting",
+    "& Validation"
+   ],
+   "file": "day-06-professional-systems/28-quantitative-validation.md",
+   "difficulty": "Professional",
+   "prerequisites": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "objective": "Test a rule honestly enough to reject it.",
+   "subtopics": [
+    {
+     "name": "Testable hypothesis",
+     "meaning": "A claim that data could prove wrong."
+    },
+    {
+     "name": "Historical data quality",
+     "meaning": "Check gaps, times and price source."
+    },
+    {
+     "name": "Objective signal rules",
+     "meaning": "Rules a stranger could follow."
+    },
+    {
+     "name": "Look-ahead bias",
+     "meaning": "Using information not known at the time."
+    },
+    {
+     "name": "Overfitting and data mining",
+     "meaning": "Trying many versions until one looks good."
+    },
+    {
+     "name": "Transaction-cost model",
+     "meaning": "Spread, commission, slippage and swap."
+    },
+    {
+     "name": "Random-entry baseline",
+     "meaning": "Same trades at random times, for comparison."
+    },
+    {
+     "name": "Out-of-sample testing",
+     "meaning": "Data kept untouched until the end."
+    },
+    {
+     "name": "Walk-forward analysis",
+     "meaning": "Repeated tests moving forward in time."
+    },
+    {
+     "name": "Expectancy and profit factor",
+     "meaning": "Average result per trade, and total wins over total losses."
+    },
+    {
+     "name": "Regime robustness",
+     "meaning": "Results split by trend, range and volatility."
+    },
+    {
+     "name": "Sample size",
+     "meaning": "Few trades give a wide range of possible true results."
+    },
+    {
+     "name": "Forward simulation",
+     "meaning": "Follow frozen rules on new prices, without real money."
+    }
+   ],
+   "book_subtopics": [
+    "Testable hypothesis",
+    "Historical data quality",
+    "Objective signal rules",
+    "Look-ahead bias",
+    "Overfitting and data mining",
+    "Transaction-cost model",
+    "Random-entry baseline",
+    "Out-of-sample testing",
+    "Walk-forward analysis",
+    "Expectancy and profit factor",
+    "Regime robustness"
+   ],
+   "book_evidence": "A",
+   "mechanism": "A test asks whether results beat luck, costs and a simple alternative.",
+   "xauusd_application": "Gold’s long rise can make almost any buying rule look clever.",
+   "timeframes": "The timeframe you plan to trade.",
+   "identification": [
+    "Exact written rules",
+    "Costs included",
+    "Data never used before"
+   ],
+   "rules": [
+    "Mark signals at the candle that confirms them.",
+    "Keep the newest data for one final test.",
+    "Compare with random entries using the same stop and target."
+   ],
+   "validation": "Results survive costs, the baseline and unseen data.",
+   "invalidation": "Any use of future information.",
+   "limitations": "30–50 examples teach the process; they prove nothing about an edge.",
+   "checkpoint": "A report another person can repeat from your notes.",
+   "claims": [
+    {
+     "text": "Trying many versions inflates results.",
+     "evidence": "A"
+    },
+    {
+     "text": "One case fell from a 63.9% to about a 35% win rate after a look-ahead fix.",
+     "evidence": "B"
+    },
+    {
+     "text": "A profitable backtest will continue.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "PBO",
+    "DSR",
+    "SSRN",
+    "FALS",
+    "LEAK"
+   ],
+   "visual_assets": [
+    "topic-28"
+   ],
+   "assignment": "Write one setup as yes-or-no rules. Ask a friend to apply them. Did you both get the same trades?",
+   "plain": {
+    "question": "How do I know if my method really works?",
+    "answer": "Write exact rules and test them on old data. Then test again on data you have never touched, with all costs included.",
+    "words": [
+     [
+      "Backtest",
+      "Trying your rules on past prices."
+     ],
+     [
+      "Look-ahead bias",
+      "Accidentally using information from the future."
+     ],
+     [
+      "Overfitting",
+      "Rules that fit the past perfectly and then fail."
+     ],
+     [
+      "Out-of-sample",
+      "Fresh data kept aside for a final, honest test."
+     ],
+     [
+      "Expectancy",
+      "Your average result per trade."
+     ]
+    ],
+    "watch_out": "Thirty good trades can be luck. A small test tells you what to study next, not that you are ready.",
+    "evidence": "A"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.1",
+    "date": "2026-12-24",
+    "note": "Added subtopics: Sample size, Forward simulation"
+   }
+  },
+  {
+   "id": 29,
+   "day": 6,
+   "module": 6,
+   "title": "Trading Performance & Psychology",
+   "title_lines": [
+    "Trading Performance",
+    "& Psychology"
+   ],
+   "file": "day-06-professional-systems/29-performance-psychology.md",
+   "difficulty": "Professional",
+   "prerequisites": [
+    26,
+    27,
+    28
+   ],
+   "objective": "Separate good decisions from good luck.",
+   "subtopics": [
+    {
+     "name": "Trade journal design",
+     "meaning": "Write the plan, the trade and the result."
+    },
+    {
+     "name": "Rule-adherence score",
+     "meaning": "Percentage of trades that followed every rule."
+    },
+    {
+     "name": "MAE and MFE",
+     "meaning": "The worst and best points reached during a trade."
+    },
+    {
+     "name": "Setup and session attribution",
+     "meaning": "Results by setup and by time of day."
+    },
+    {
+     "name": "Loss aversion",
+     "meaning": "Losses feel larger than equal gains."
+    },
+    {
+     "name": "Disposition effect",
+     "meaning": "Selling winners early and holding losers."
+    },
+    {
+     "name": "FOMO and revenge trading",
+     "meaning": "Chasing, or trying to win money back."
+    },
+    {
+     "name": "Hindsight and confirmation bias",
+     "meaning": "Seeing patterns afterwards, or only what agrees."
+    },
+    {
+     "name": "Process over outcome",
+     "meaning": "Judge the decision before the result."
+    },
+    {
+     "name": "Suspension and reset rules",
+     "meaning": "When to stop, and how to restart."
+    },
+    {
+     "name": "Emotional discipline",
+     "meaning": "Decide while calm, then follow the written rule under pressure."
+    }
+   ],
+   "book_subtopics": [
+    "Trade journal design",
+    "Rule-adherence score",
+    "MAE and MFE",
+    "Setup and session attribution",
+    "Loss aversion",
+    "Disposition effect",
+    "FOMO and revenge trading",
+    "Hindsight and confirmation bias",
+    "Process over outcome",
+    "Suspension and reset rules"
+   ],
+   "book_evidence": "AB",
+   "mechanism": "Results mix method, execution and luck. A journal pulls them apart.",
+   "xauusd_application": "Fast gold moves invite chasing and revenge trades.",
+   "timeframes": "Every trade, every week.",
+   "identification": [
+    "Rule score",
+    "Reason for each deviation",
+    "Results by setup and session"
+   ],
+   "rules": [
+    "Write the plan before the trade.",
+    "Score rules yes or no.",
+    "Stop for the day after two broken rules."
+   ],
+   "validation": "Entries are written at the time, not later.",
+   "invalidation": "Missing or edited entries.",
+   "limitations": "Self-reported feelings are rough data. This is not psychological advice.",
+   "checkpoint": "A 20-trade journal with a 95% rule score.",
+   "claims": [
+    {
+     "text": "Individual investors sold gains more readily than losses.",
+     "evidence": "A"
+    },
+    {
+     "text": "A calm mood improves results.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "ODEAN"
+   ],
+   "visual_assets": [
+    "topic-29"
+   ],
+   "assignment": "Journal ten practice trades. Score only one thing: did you follow your rules, yes or no?",
+   "plain": {
+    "question": "Was it a bad trade, or just a losing trade?",
+    "answer": "They are different. Following your rules and losing is a good trade. Breaking them and winning is a dangerous one.",
+    "words": [
+     [
+      "Journal",
+      "A written record of every trade and the reason for it."
+     ],
+     [
+      "Rule score",
+      "The share of trades where you followed every rule."
+     ],
+     [
+      "FOMO",
+      "Fear of missing out. It makes you chase."
+     ],
+     [
+      "Revenge trading",
+      "Trading quickly to win back a loss."
+     ],
+     [
+      "Loss aversion",
+      "Losses hurt more than equal wins feel good."
+     ]
+    ],
+    "watch_out": "If you break your rules twice in a day, stop for that day.",
+    "evidence": "AB"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.1",
+    "date": "2026-12-24",
+    "note": "Added subtopics: Emotional discipline"
+   }
+  },
+  {
+   "id": 30,
+   "day": 6,
+   "module": 6,
+   "title": "Complete XAUUSD SMC Trading System",
+   "title_lines": [
+    "Complete XAUUSD SMC Trading System"
+   ],
+   "file": "day-06-professional-systems/30-complete-trading-system.md",
+   "difficulty": "Professional",
+   "prerequisites": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+   ],
+   "objective": "Write a rulebook that someone else could follow.",
+   "subtopics": [
+    {
+     "name": "System scope and instrument",
+     "meaning": "What you trade, and what you ignore."
+    },
+    {
+     "name": "Daily preparation routine",
+     "meaning": "The same checks each day."
+    },
+    {
+     "name": "Approved setup list",
+     "meaning": "One or two setups only."
+    },
+    {
+     "name": "Entry and cancellation rules",
+     "meaning": "Exact conditions to enter or cancel."
+    },
+    {
+     "name": "Written risk policy",
+     "meaning": "Risk per trade, day and week."
+    },
+    {
+     "name": "Written exit policy",
+     "meaning": "How every trade ends."
+    },
+    {
+     "name": "Stand-down list",
+     "meaning": "Times and conditions to stay out."
+    },
+    {
+     "name": "Deployment gates",
+     "meaning": "Tests to pass before the next stage."
+    },
+    {
+     "name": "Rulebook version control",
+     "meaning": "Number and date every rule change."
+    },
+    {
+     "name": "Performance review cycle",
+     "meaning": "A fixed schedule for reviewing results."
+    },
+    {
+     "name": "Personal trading rulebook",
+     "meaning": "The two-page document you follow."
+    }
+   ],
+   "book_subtopics": [
+    "System scope and instrument",
+    "Daily preparation routine",
+    "Approved setup list",
+    "Entry and cancellation rules",
+    "Written risk policy",
+    "Written exit policy",
+    "Stand-down list",
+    "Deployment gates",
+    "Rulebook version control",
+    "Performance review cycle",
+    "Personal trading rulebook"
+   ],
+   "book_evidence": "AB",
+   "mechanism": "A system links preparation, rules, risk, records and review into one loop.",
+   "xauusd_application": "Ties XAUUSD specifications, India times and news limits into one document.",
+   "timeframes": "D1 to M1, by role.",
+   "identification": [
+    "Two pages or fewer",
+    "One or two setups",
+    "A stand-down list"
+   ],
+   "rules": [
+    "Every rule must be answerable yes or no.",
+    "Change rules only at a scheduled review.",
+    "Move to the next stage only after its gate is passed."
+   ],
+   "validation": "Another person makes the same decisions from it.",
+   "invalidation": "Any rule that needs “it depends”.",
+   "limitations": "A clear rulebook can still describe a losing method.",
+   "checkpoint": "A dated version 1.0 with a test report and journal attached.",
+   "claims": [
+    {
+     "text": "Written rules can be checked.",
+     "evidence": "A"
+    },
+    {
+     "text": "Following this system makes money.",
+     "evidence": "C"
+    }
+   ],
+   "sources": [
+    "PBO",
+    "SSRN",
+    "ODEAN"
+   ],
+   "visual_assets": [
+    "topic-30"
+   ],
+   "assignment": "Write version 1.0 of your rulebook. Use one setup only.",
+   "plain": {
+    "question": "How does everything become one system?",
+    "answer": "Put your choices on two pages: what you trade, when, how, how much and when you stop. Then follow, measure and improve.",
+    "words": [
+     [
+      "Rulebook",
+      "Your written instructions to yourself."
+     ],
+     [
+      "Setup list",
+      "The one or two setups you are allowed to trade."
+     ],
+     [
+      "Stand-down list",
+      "Times when you must not trade."
+     ],
+     [
+      "Version",
+      "A number for your rules, so changes are never secret."
+     ],
+     [
+      "Review",
+      "A fixed day to study your results."
+     ]
+    ],
+    "watch_out": "Do not change rules in the middle of a week or after one painful loss.",
+    "evidence": "AB"
+   },
+   "status": "published",
+   "revision": {
+    "version": "0.9.0",
+    "date": "2026-12-24",
+    "note": "First version"
+   }
+  }
+ ]
+}

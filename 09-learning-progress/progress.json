@@ -1,0 +1,179 @@
+{
+ "schema": 1,
+ "note": "Progress committed to GitHub. The dashboard keeps its own copy in your browser until you export it.",
+ "updated": null,
+ "topics": [
+  {
+   "id": 1,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 2,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 3,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 4,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 5,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 6,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 7,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 8,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 9,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 10,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 11,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 12,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 13,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 14,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 15,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 16,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 17,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 18,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 19,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 20,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 21,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 22,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 23,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 24,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 25,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 26,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 27,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 28,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 29,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "id": 30,
+   "status": "not_started",
+   "completed_on": null
+  }
+ ],
+ "practical_days": [
+  {
+   "day": 7,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "day": 8,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "day": 9,
+   "status": "not_started",
+   "completed_on": null
+  },
+  {
+   "day": 10,
+   "status": "not_started",
+   "completed_on": null
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+test_id,record_type,strategy_version,data_source,price_side_bid_ask_mid,period_start,period_end,sample_in_or_out,signal_time_utc,confirmation_time_utc,setup_conditions,entry_rule,exit_rule,spread_assumption,slippage_assumption,entry,stop,exit,outcome,net_r_multiple,mae_r,mfe_r,running_drawdown_r,validation_class

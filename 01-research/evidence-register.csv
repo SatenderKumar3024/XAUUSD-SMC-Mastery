@@ -1,0 +1,69 @@
+claim_id,topic_id,topic,claim,evidence_grade,topic_source_keys,last_reviewed
+T01-1,1,Gold Market Architecture,Gold trades in several linked venues.,A,CME CME-FC LBMA WGC HAUPT BIS,2026-12-24
+T01-2,1,Gold Market Architecture,COMEX GC is 100 oz with a $0.10 tick.,A,CME CME-FC LBMA WGC HAUPT BIS,2026-12-24
+T01-3,1,Gold Market Architecture,Futures contribute more to price discovery than their volume suggests.,A,CME CME-FC LBMA WGC HAUPT BIS,2026-12-24
+T02-1,2,Market Microstructure & Order Mechanics,Market orders consume resting orders.,A,CME CFTC HAUPT,2026-12-24
+T02-2,2,Market Microstructure & Order Mechanics,CFTC position data are for Tuesday and usually released on Friday.,A,CME CFTC HAUPT,2026-12-24
+T02-3,2,Market Microstructure & Order Mechanics,A candle pattern identifies a bank’s order.,C,CME CFTC HAUPT,2026-12-24
+T03-1,3,Market Structure & Swing Analysis,Swing sequences describe direction.,B,ICT BATTEN,2026-12-24
+T03-2,3,Market Structure & Swing Analysis,A pivot needs later candles to be confirmed.,A,ICT BATTEN,2026-12-24
+T04-1,4,Internal & External Structural Hierarchy,Structure is nested across timeframes.,B,ICT,2026-12-24
+T04-2,4,Internal & External Structural Hierarchy,An internal break always comes before a reversal.,C,ICT,2026-12-24
+T05-1,5,"Structural Transitions: BOS, CHoCH & MSS",The labels are conventions.,B,ICT SSRN,2026-12-24
+T05-2,5,"Structural Transitions: BOS, CHoCH & MSS",MSS improves the odds of a reversal.,C,ICT SSRN,2026-12-24
+T06-1,6,Buy-Side & Sell-Side Liquidity,Stop orders cluster and can feed fast moves in currency markets.,A,OSLER AGG,2026-12-24
+T06-2,6,Buy-Side & Sell-Side Liquidity,Gold shows effects around round numbers.,A,OSLER AGG,2026-12-24
+T06-3,6,Buy-Side & Sell-Side Liquidity,Price must travel to liquidity.,C,OSLER AGG,2026-12-24
+T07-1,7,Liquidity Pool Mapping,Visible levels are easy to define objectively.,B,AGG OSLER,2026-12-24
+T07-2,7,Liquidity Pool Mapping,Gold reacts around round numbers on average.,A,AGG OSLER,2026-12-24
+T07-3,7,Liquidity Pool Mapping,A fresh level reverses price reliably.,C,AGG OSLER,2026-12-24
+T08-1,8,Internal & External Range Liquidity,Inside and outside are definitions.,B,ICT,2026-12-24
+T08-2,8,Internal & External Range Liquidity,Price alternates between inside and outside liquidity.,C,ICT,2026-12-24
+T09-1,9,Liquidity Sweeps & Runs,Fast moves can follow stop clusters.,A,OSLER SSRN ICT,2026-12-24
+T09-2,9,Liquidity Sweeps & Runs,A sweep makes a reversal more likely on gold.,C,OSLER SSRN ICT,2026-12-24
+T10-1,10,Inducement & Failed-Move Traps,Failed breaks are observable.,B,ICT,2026-12-24
+T10-2,10,Inducement & Failed-Move Traps,Price was moved on purpose to trap traders.,C,ICT,2026-12-24
+T11-1,11,Displacement & Impulsive Price Delivery,Candle size can be measured objectively.,A,ICT SSRN,2026-12-24
+T11-2,11,Displacement & Impulsive Price Delivery,Displacement shows institutional buying.,C,ICT SSRN,2026-12-24
+T12-1,12,Fair Value Gap,The three-candle shape is exact.,B,ICT SSRN,2026-12-24
+T12-2,12,Fair Value Gap,"Gaps usually fill, or fill profitably.",C,ICT SSRN,2026-12-24
+T13-1,13,Advanced Imbalance Models,The types can be defined by geometry.,B,ICT PBO,2026-12-24
+T13-2,13,Advanced Imbalance Models,Special gaps work better than ordinary ones.,C,ICT PBO,2026-12-24
+T14-1,14,Order Blocks,A block can be defined by rule.,B,ICT LEAK,2026-12-24
+T14-2,14,Order Blocks,Unfilled bank orders sit in the block.,C,ICT LEAK,2026-12-24
+T15-1,15,Advanced Block Models,A sweep separates breaker from mitigation in ICT usage.,B,BREAKER ICT,2026-12-24
+T15-2,15,Advanced Block Models,Failed blocks reverse reliably.,C,BREAKER ICT,2026-12-24
+T16-1,16,Dealing Range & Relative Valuation,The arithmetic is exact.,A,ICT,2026-12-24
+T16-2,16,Dealing Range & Relative Valuation,62–79% gives better entries.,C,ICT,2026-12-24
+T17-1,17,Multi-Timeframe Analysis,Timeframes share the same prices.,A,ICT SSRN,2026-12-24
+T17-2,17,Multi-Timeframe Analysis,Alignment improves results.,C,ICT SSRN,2026-12-24
+T18-1,18,Trading Session Architecture,LBMA auctions run at 10:30 and 15:00 London.,A,LBMA CME-FC FOMC SB BLS,2026-12-24
+T18-2,18,Trading Session Architecture,COMEX pauses for an hour from 17:00 New York.,A,LBMA CME-FC FOMC SB BLS,2026-12-24
+T18-3,18,Trading Session Architecture,Kill zones give better trades.,C,LBMA CME-FC FOMC SB BLS,2026-12-24
+T19-1,19,Power of Three & Price-Delivery Cycles,The phases can be defined.,B,ICT SSRN,2026-12-24
+T19-2,19,Power of Three & Price-Delivery Cycles,Most gold days follow the model.,C,ICT SSRN,2026-12-24
+T20-1,20,Gold Macroeconomics & Intermarket Analysis,"Real rates, inflation expectations and pessimism are studied drivers.",A,CHIFED DFII FOMC CFTC BLS,2026-12-24
+T20-2,20,Gold Macroeconomics & Intermarket Analysis,The links are stable enough to trade alone.,C,CHIFED DFII FOMC CFTC BLS,2026-12-24
+T20-3,20,Gold Macroeconomics & Intermarket Analysis,US CPI and jobs reports are normally scheduled for 08:30 New York time.,A,CHIFED DFII FOMC CFTC BLS,2026-12-24
+T21-1,21,Directional Bias Framework,Writing plans first reduces hindsight.,B,ICT DFII,2026-12-24
+T21-2,21,Directional Bias Framework,This bias method predicts gold.,C,ICT DFII,2026-12-24
+T22-1,22,SMC Reversal Model,The sequence can be written as rules.,B,SSRN FALS ICT,2026-12-24
+T22-2,22,SMC Reversal Model,The setup is profitable after costs.,C,SSRN FALS ICT,2026-12-24
+T23-1,23,SMC Continuation Model,The sequence can be written as rules.,B,SSRN FALS,2026-12-24
+T23-2,23,SMC Continuation Model,The zone adds value beyond the trend itself.,C,SSRN FALS,2026-12-24
+T24-1,24,Advanced ICT Setup Models,Silver Bullet uses three fixed New York hours.,B,SB ICT PBO,2026-12-24
+T24-2,24,Advanced ICT Setup Models,Named setups beat simpler ones.,C,SB ICT PBO,2026-12-24
+T25-1,25,Trade Execution Architecture,A stop order does not guarantee its price.,A,CME SSRN,2026-12-24
+T25-2,25,Trade Execution Architecture,Buy orders fill at the ask.,A,CME SSRN,2026-12-24
+T25-3,25,Trade Execution Architecture,Confirmation entries are better than limit entries.,C,CME SSRN,2026-12-24
+T26-1,26,Risk Management & Position Sizing,The formula is arithmetic.,A,CME CME-FC,2026-12-24
+T26-2,26,Risk Management & Position Sizing,0.5% is the best risk level.,C,CME CME-FC,2026-12-24
+T27-1,27,Trade Management & Exit Optimization,Traders tend to sell winners early and keep losers.,A,ODEAN SSRN,2026-12-24
+T27-2,27,Trade Management & Exit Optimization,Break-even stops always help.,C,ODEAN SSRN,2026-12-24
+T28-1,28,Quantitative Backtesting & Validation,Trying many versions inflates results.,A,PBO DSR SSRN FALS LEAK,2026-12-24
+T28-2,28,Quantitative Backtesting & Validation,One case fell from a 63.9% to about a 35% win rate after a look-ahead fix.,B,PBO DSR SSRN FALS LEAK,2026-12-24
+T28-3,28,Quantitative Backtesting & Validation,A profitable backtest will continue.,C,PBO DSR SSRN FALS LEAK,2026-12-24
+T29-1,29,Trading Performance & Psychology,Individual investors sold gains more readily than losses.,A,ODEAN,2026-12-24
+T29-2,29,Trading Performance & Psychology,A calm mood improves results.,C,ODEAN,2026-12-24
+T30-1,30,Complete XAUUSD SMC Trading System,Written rules can be checked.,A,PBO SSRN ODEAN,2026-12-24
+T30-2,30,Complete XAUUSD SMC Trading System,Following this system makes money.,C,PBO SSRN ODEAN,2026-12-24
