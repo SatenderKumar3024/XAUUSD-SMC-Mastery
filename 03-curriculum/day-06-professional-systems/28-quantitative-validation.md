@@ -42,6 +42,8 @@ Test a rule honestly enough to reject it.
 | 28.9 | Walk-forward analysis | Repeated tests moving forward in time. |
 | 28.10 | Expectancy and profit factor | Average result per trade, and total wins over total losses. |
 | 28.11 | Regime robustness | Results split by trend, range and volatility. |
+| 28.12 | Sample size | Few trades give a wide range of possible true results. |
+| 28.13 | Forward simulation | Follow frozen rules on new prices, without real money. |
 
 ## How it works
 
@@ -110,6 +112,7 @@ Thirty good trades can be luck. A small test tells you what to study next, not t
 
 | Version | Date | Change |
 |---|---|---|
+| 0.9.1 | 2026-12-24 | Added subtopics: Sample size, Forward simulation |
 | 0.9.0 | 2026-12-24 | First version |
 
 ---

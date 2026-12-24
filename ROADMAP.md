@@ -9,7 +9,7 @@
 | 0.5 Premium book | Done, awaiting owner review |
 | 0.6 Practical templates | Done |
 | 0.7 Dashboard | Done, tested in Chromium |
-| 0.9 Quality assurance | Local checks passed; see the [audit](05-premium-book/quality-audits/audit-v0.9.0.md) |
+| 0.9 Quality assurance | Local and GitHub checks passed; see the [audit](05-premium-book/quality-audits/audit-v0.9.1.md) |
 | 1.0 First verified edition | Waiting for owner review |
 
 ## Next

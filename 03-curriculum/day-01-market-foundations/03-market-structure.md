@@ -40,6 +40,7 @@ Mark swings with a fixed rule and name the state: up, down or range.
 | 3.7 | Impulse and corrective legs | Fast moves with the trend, slower moves against it. |
 | 3.8 | ATR-scaled swings | Judge swing size against recent average range, not fixed dollars. |
 | 3.9 | Inside and outside bars | Candles inside or around the previous one need a written rule. |
+| 3.10 | Trending structure | New highs or new lows keep forming in one direction. |
 
 ## How it works
 
@@ -106,6 +107,7 @@ Structure describes the past; it does not forecast.
 
 | Version | Date | Change |
 |---|---|---|
+| 0.9.1 | 2026-12-24 | Added subtopics: Trending structure |
 | 0.9.0 | 2026-12-24 | First version |
 
 ---

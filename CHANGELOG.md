@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.9.1 (2026-12-24)
+
+### Added
+- 18 subtopics to cover every item in the project brief (303 in total); the ten-page atlas keeps its shorter lists
+- Official BLS and BIS sources
+- Diagram galleries by type
+- Dashboard: goals, topics left, book version and research status
+
+### Changed
+- Visibility notes: the owner has said public or private is fine
+
 ## 0.9.0 (2026-12-24)
 
 ### Added

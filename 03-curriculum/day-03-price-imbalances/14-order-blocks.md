@@ -40,6 +40,7 @@ Mark order blocks by one fixed rule.
 | 14.7 | Qualifying displacement | The move away must meet your strength rule. |
 | 14.8 | Fresh or mitigated block | Whether price has returned yet. |
 | 14.9 | Block invalidation | A close through the far side ends it. |
+| 14.10 | Block qualification | Strong move, broken structure and a clear origin candle, all three. |
 
 ## How it works
 
@@ -107,6 +108,7 @@ Dating a block too early leaks future information into tests.
 
 | Version | Date | Change |
 |---|---|---|
+| 0.9.1 | 2026-12-24 | Added subtopics: Block qualification |
 | 0.9.0 | 2026-12-24 | First version |
 
 ---

@@ -40,6 +40,7 @@ Build a short, ranked map of levels before the session.
 | 7.7 | Trendline liquidity | Stops assumed to follow a sloping line. |
 | 7.8 | Fresh versus spent pools | Remove a level once price has traded through it. |
 | 7.9 | Level-tolerance rules | How close two highs must be to count as equal, set before looking. |
+| 7.10 | Swing-point liquidity | Orders assumed to sit beyond confirmed swing highs and lows. |
 
 ## How it works
 
@@ -107,6 +108,7 @@ A map lists possible places, not directions.
 
 | Version | Date | Change |
 |---|---|---|
+| 0.9.1 | 2026-12-24 | Added subtopics: Swing-point liquidity |
 | 0.9.0 | 2026-12-24 | First version |
 
 ---

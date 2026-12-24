@@ -42,6 +42,7 @@ Calculate size from risk, using your broker’s numbers.
 | 26.9 | Correlated exposure | Several trades that are really one bet. |
 | 26.10 | Daily and weekly loss limits | Hard limits that end your day or week. |
 | 26.11 | Drawdown and risk of ruin | How deep losses go, and the chance of not recovering. |
+| 26.12 | Planned risk-to-reward | Compare the planned loss with the planned gain before entry. |
 
 ## How it works
 
@@ -108,6 +109,7 @@ Gaps and slippage can make the loss larger than planned.
 
 | Version | Date | Change |
 |---|---|---|
+| 0.9.1 | 2026-12-24 | Added subtopics: Planned risk-to-reward |
 | 0.9.0 | 2026-12-24 | First version |
 
 ---

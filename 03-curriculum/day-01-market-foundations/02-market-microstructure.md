@@ -40,6 +40,7 @@ Describe how orders meet and why spreads and slippage exist.
 | 2.7 | Tick volume vs real volume | Broker tick volume counts price updates, not ounces traded. |
 | 2.8 | Open interest and COT data | Open contracts, and a weekly US report on who holds them. |
 | 2.9 | What candles cannot show | Candles hide who traded, how much and why. |
+| 2.10 | Slippage | The gap between the price you expected and the price you got. |
 
 ## How it works
 
@@ -111,6 +112,7 @@ Retail charts show one broker’s quotes only.
 
 | Version | Date | Change |
 |---|---|---|
+| 0.9.1 | 2026-12-24 | Added subtopics: Slippage |
 | 0.9.0 | 2026-12-24 | First version |
 
 ---

@@ -5,6 +5,8 @@
 
 Rebuild with `python scripts/build-visuals.py`.
 
+Browse by type: [mind maps](mind-maps/README.md) · [trees](tree-diagrams/README.md) · [market schematics](market-schematics/README.md) · [system architectures](system-architectures/README.md) · [decision trees](decision-trees/README.md) · [timelines](timelines/README.md)
+
 | Diagram | Kind | Topic |
 |---|---|---|
 | [Gold Market Architecture](svg/topic-01.svg) | architecture | [01 Gold Market Architecture](../03-curriculum/day-01-market-foundations/01-gold-market-architecture.md) |

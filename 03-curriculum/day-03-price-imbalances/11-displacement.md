@@ -40,6 +40,7 @@ Measure strength instead of judging by eye.
 | 11.7 | Follow-through | Later candles keep the ground gained. |
 | 11.8 | News-driven spikes | Separate scheduled-news candles from ordinary ones. |
 | 11.9 | Exhaustion filter | Skip extreme candles that may already be finished. |
+| 11.10 | Momentum qualification | The candle passes both size tests, or it does not count. |
 
 ## How it works
 
@@ -105,6 +106,7 @@ The thresholds are examples to test, not proven settings.
 
 | Version | Date | Change |
 |---|---|---|
+| 0.9.1 | 2026-12-24 | Added subtopics: Momentum qualification |
 | 0.9.0 | 2026-12-24 | First version |
 
 ---

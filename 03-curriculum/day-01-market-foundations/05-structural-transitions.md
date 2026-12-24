@@ -40,6 +40,8 @@ Label BOS, CHoCH and MSS the same way every time.
 | 5.7 | Displacement-backed shifts | Check the strength of the breaking candle against ATR. |
 | 5.8 | Failed structural breaks | Breaks that quickly return inside. |
 | 5.9 | Transition labelling rules | A fixed order for applying the labels, so two people agree. |
+| 5.10 | Structural confirmation | A finished close beyond the level, as your rule requires. |
+| 5.11 | Structural invalidation | The level or close that proves your reading wrong. |
 
 ## How it works
 
@@ -109,6 +111,7 @@ Educators define these terms differently; this project uses one fixed set.
 
 | Version | Date | Change |
 |---|---|---|
+| 0.9.1 | 2026-12-24 | Added subtopics: Structural confirmation, Structural invalidation |
 | 0.9.0 | 2026-12-24 | First version |
 
 ---

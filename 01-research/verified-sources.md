@@ -1,7 +1,7 @@
 <!-- Generated from curriculum.json by scripts/build-docs.py. Do not edit by hand. -->
 # Verified sources
 
-23 sources, last checked 2026-12-24. “Checked” means the page or its search record was opened and matched to the note. It does not mean every paper was read in full.
+25 sources, last checked 2026-12-24. “Checked” means the page or its search record was opened and matched to the note. It does not mean every paper was read in full.
 
 | Key | Source | Type | Strength | What it supports | Topics |
 |---|---|---|---|---|---|
@@ -28,5 +28,7 @@
 | BREAKER | [TMGM Academy: Breaker block and mitigation block definitions](https://www.tmgm.com/en-in/academy/trading-academy/breaker-block) | Practitioner | B | A sweep separates the two block types. Broker education page. | 15 |
 | SB | [LuxAlgo: Silver Bullet concept page](https://www.luxalgo.com/library/concept/silver-bullet/) | Practitioner | B | 3–4 AM, 10–11 AM and 2–3 PM New York time. | 18, 24 |
 | RBI | [Reserve Bank of India: Alert List of unauthorised forex entities](https://rbi.org.in/Scripts/Bs_viewcontent.aspx?Id=4235) | Regulator | A | Absence from the list does not mean an entity is authorised. | Research notes |
+| BLS | [US Bureau of Labor Statistics: Release schedule 2027](https://www.bls.gov/schedule/2027/home.htm) | Official | A | CPI and jobs reports are scheduled for 08:30 Eastern Time. | 18, 20 |
+| BIS | [Bank for International Settlements: OTC derivatives statistics at end-June 2025](https://www.bis.org/publ/otc_hy2512.htm) | Official | A | Twice-yearly totals for dealer derivatives, including gold. Totals only, not individual trades. | 01 |
 
 **Strength:** A = official, regulatory or academic source. B = practitioner teaching; it defines terms and proves nothing. Preliminary = a working paper or public code test that has not been peer-reviewed.

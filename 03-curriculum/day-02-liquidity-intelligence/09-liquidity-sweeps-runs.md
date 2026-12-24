@@ -40,6 +40,8 @@ Tell a sweep from a run using closes.
 | 9.7 | Penetration depth in ATR | How far price went past, measured in ATR. |
 | 9.8 | Confirmation window | The number of candles allowed for the close back. |
 | 9.9 | Double sweeps | The level is swept twice before any reaction. |
+| 9.10 | Sweep identification test | Level first, crossing second, close third, all inside the window. |
+| 9.11 | Sweep invalidation | Two closes in a row beyond the level cancel the sweep reading. |
 
 ## How it works
 
@@ -108,6 +110,7 @@ The three-candle window is a starting choice, not an optimised value.
 
 | Version | Date | Change |
 |---|---|---|
+| 0.9.1 | 2026-12-24 | Added subtopics: Sweep identification test, Sweep invalidation |
 | 0.9.0 | 2026-12-24 | First version |
 
 ---

@@ -13,4 +13,4 @@ It tracks topics, subtopics, assignments, practice days, your level, notes and r
 
 `data.js` is generated from the curriculum by `scripts/build-docs.py`.
 
-This dashboard is private. Do not publish it with GitHub Pages or another public host unless you choose to.
+If the repository is public, other people can download this page, but they cannot see your ticks or notes. An exported backup does contain your notes, so do not commit it.

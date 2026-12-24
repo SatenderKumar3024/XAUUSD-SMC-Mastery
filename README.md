@@ -4,7 +4,7 @@
 
 **By Satender Kumar.** A ten-day course that teaches how gold trades, what Smart Money Concepts terms mean and how to test them honestly.
 
-**30 topics · 6 study days · 4 practice days · 2 books · 41 diagrams**
+**30 topics · 303 subtopics · 6 study days · 4 practice days · 2 books · 41 diagrams**
 
 ## Start here
 
@@ -119,6 +119,14 @@ flowchart LR
 
 ![Curriculum mind map](06-visual-knowledge/svg/curriculum-mind-map.svg)
 
+### Diagram gallery
+
+| Breaks in structure | Sweep or run |
+|---|---|
+| ![Two breaks with the trend, then a warning](06-visual-knowledge/svg/topic-05.svg) | ![A sweep closes back inside; a run stays outside](06-visual-knowledge/svg/topic-09.svg) |
+| **Fair value gap** | **Trading sessions in India time** |
+| ![Three-candle gaps](06-visual-knowledge/svg/topic-12.svg) | ![Session timeline](06-visual-knowledge/svg/topic-18.svg) |
+
 ## Evidence grades
 
 | Grade | Meaning |
@@ -131,7 +139,7 @@ Grades apply to single claims, not whole topics.
 
 ## Status
 
-Version **0.9.0**, 24 December 2026. Content is complete and waiting for the author’s review before 1.0. See the [roadmap](ROADMAP.md), [changelog](CHANGELOG.md), [charter](PROJECT-CHARTER.md) and [how to make changes](CONTRIBUTING.md).
+Version **0.9.1**, 24 December 2026. Content is complete. The author’s review comes before version 1.0. See the [roadmap](ROADMAP.md), [changelog](CHANGELOG.md), [charter](PROJECT-CHARTER.md) and [how to make changes](CONTRIBUTING.md).
 
 Learning progress committed here: **0 of 30 topics**.
 

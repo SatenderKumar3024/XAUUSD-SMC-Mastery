@@ -19,7 +19,7 @@
     const t = D.topics.filter(x => topic(x.id).done).length, p = D.practical.filter(x => S.days[x.day]).length, all = Math.round((t + p) / (D.topics.length + D.practical.length) * 100);
     $('pct').textContent = all + '%'; $('arc').style.strokeDashoffset = 326.7 * (1 - all / 100); document.querySelector('.ring').setAttribute('aria-label', `Overall progress ${all} percent`);
     const a = D.modules.filter(m => S.assignments[m.day]).length, cl = D.topics.reduce((n, x) => n + x.claims.C, 0);
-    $('stats').replaceChildren(...[[`${t} of 30`, 'topics finished'], [`${p} of 4`, 'practice days finished'], [`${a} of 6`, 'assignments done'], [cl, 'claims still unproven (grade C)']].map(([n, l]) => el('div', { className: 'stat' }, el('b', { textContent: n }), l)));
+    $('stats').replaceChildren(...[[`${Math.round(t / 30 * 100)}%`, `theory: ${t} done, ${30 - t} left`], [`${p * 25}%`, `practice: ${p} done, ${4 - p} left`], [`${a} of 6`, 'assignments done'], [cl, 'claims to test yourself (grade C)']].map(([n, l]) => el('div', { className: 'stat' }, el('b', { textContent: n }), l)));
     const n = D.topics.find(x => !topic(x.id).done), q = D.practical.find(x => !S.days[x.day]);
     if (n) { $('nextTitle').textContent = `${n.id}. ${n.q}`; $('nextText').textContent = `Day ${n.day} · ${n.title}`; $('nextLink').href = `../03-curriculum/${n.file}`; }
     else if (q) { $('nextTitle').textContent = `Day ${q.day}: ${q.title}`; $('nextText').textContent = q.subtitle; $('nextLink').href = `../04-practical-training/${q.folder}/README.md`; }
@@ -52,7 +52,7 @@
     const lev = el('select', {}, ...LEVELS.map((l, i) => el('option', { value: i, textContent: l, selected: i === s.level }))); lev.onchange = () => { s.level = +lev.value; save(); };
     const note = el('textarea', { value: s.note, placeholder: 'What is still unclear?', maxLength: 4000 }); note.oninput = () => { s.note = note.value; save(); };
     d.append(el('summary', {}, el('span', { className: 'n', textContent: t.id }), el('span', { className: 't' }, el('strong', { textContent: t.q }), el('span', { textContent: `${t.title} · ${t.level}` })), badge),
-      el('div', { className: 'body' }, el('p', { textContent: t.a }), el('a', { href: `../03-curriculum/${t.file}`, textContent: 'Open the full lesson' }), subs, el('p', {}, el('strong', { textContent: 'Practice: ' }), t.task), el('p', {}, el('strong', { textContent: 'Checkpoint: ' }), t.check), el('p', { className: 'small', textContent: `Evidence: ${t.claims.A} established, ${t.claims.B} practitioner, ${t.claims.C} unproven claims` }), el('div', { className: 'row' }, el('label', {}, 'My level', lev)), el('label', { className: 'big' }, doneBox, 'I can explain this topic in my own words'), el('label', {}, 'My notes', note)));
+      el('div', { className: 'body' }, el('p', { textContent: t.a }), el('p', {}, el('strong', { textContent: 'Goal: ' }), t.goal), el('a', { href: `../03-curriculum/${t.file}`, textContent: 'Open the full lesson' }), subs, el('p', {}, el('strong', { textContent: 'Practice: ' }), t.task), el('p', {}, el('strong', { textContent: 'Checkpoint: ' }), t.check), el('p', { className: 'small', textContent: `Evidence: ${t.claims.A} established, ${t.claims.B} practitioner, ${t.claims.C} unproven claims` }), el('div', { className: 'row' }, el('label', {}, 'My level', lev)), el('label', { className: 'big' }, doneBox, 'I can explain this topic in my own words'), el('label', {}, 'My notes', note)));
     mark(); return d;
   }
 
@@ -69,6 +69,6 @@
   };
   $('imp').onchange = async e => { const f = e.target.files[0]; if (!f) return; try { const x = JSON.parse(await f.text()); if (!x || !x.topics || typeof x.topics !== 'object') throw 0; S = clean(x); save(); showDay(progress()); reminders(); $('msg').textContent = 'Progress imported.'; } catch { $('msg').textContent = 'That file is not a progress backup. Nothing was changed.'; } e.target.value = ''; };
   $('reset').onclick = () => { if (confirm('Delete all progress and notes saved in this browser?')) { S = blank(); save(); showDay(1); reminders(); $('msg').textContent = 'Progress cleared.'; } };
-  $('ver').textContent = `Curriculum version ${D.version}, updated ${D.updated}.`;
+  $('ver').textContent = `Curriculum and book version ${D.version}, updated ${D.updated}. Research: ${D.research.sources} sources checked ${D.research.checked}; ${D.research.claims.A} claims established, ${D.research.claims.B} practitioner, ${D.research.claims.C} unproven.`;
   showDay(progress()); reminders();
 })();

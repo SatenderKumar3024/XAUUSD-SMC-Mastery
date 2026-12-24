@@ -1,7 +1,7 @@
 {
  "project": "XAUUSD Smart Money Concepts",
  "author": "Satender Kumar",
- "version": "0.9.0",
+ "version": "0.9.1",
  "updated": "2026-12-24",
  "modules": [
   {
@@ -296,6 +296,24 @@
    "strength": "A",
    "note": "Absence from the list does not mean an entity is authorised.",
    "checked": "2026-12-24"
+  },
+  "BLS": {
+   "author": "US Bureau of Labor Statistics",
+   "title": "Release schedule 2027",
+   "url": "https://www.bls.gov/schedule/2027/home.htm",
+   "type": "Official",
+   "strength": "A",
+   "note": "CPI and jobs reports are scheduled for 08:30 Eastern Time.",
+   "checked": "2026-12-24"
+  },
+  "BIS": {
+   "author": "Bank for International Settlements",
+   "title": "OTC derivatives statistics at end-June 2025",
+   "url": "https://www.bis.org/publ/otc_hy2512.htm",
+   "type": "Official",
+   "strength": "A",
+   "note": "Twice-yearly totals for dealer derivatives, including gold. Totals only, not individual trades.",
+   "checked": "2026-12-24"
   }
  },
  "topics": [
@@ -348,6 +366,18 @@
     {
      "name": "Broker price feeds",
      "meaning": "Your chart shows your broker’s own quotes, not a world tape."
+    },
+    {
+     "name": "Physical gold bars",
+     "meaning": "Large bars held in vaults support the wholesale market; most traders never handle them."
+    },
+    {
+     "name": "Institutional participants",
+     "meaning": "Banks, funds, miners, refiners and central banks trade for different reasons."
+    },
+    {
+     "name": "Price formation",
+     "meaning": "The price forms where buyers and sellers in linked markets agree to trade."
     }
    ],
    "book_subtopics": [
@@ -398,7 +428,8 @@
     "CME-FC",
     "LBMA",
     "WGC",
-    "HAUPT"
+    "HAUPT",
+    "BIS"
    ],
    "visual_assets": [
     "topic-01"
@@ -434,9 +465,9 @@
    },
    "status": "published",
    "revision": {
-    "version": "0.9.0",
+    "version": "0.9.1",
     "date": "2026-12-24",
-    "note": "First version"
+    "note": "Added subtopics: Physical gold bars, Institutional participants, Price formation"
    }
   },
   {
@@ -490,6 +521,10 @@
     {
      "name": "What candles cannot show",
      "meaning": "Candles hide who traded, how much and why."
+    },
+    {
+     "name": "Slippage",
+     "meaning": "The gap between the price you expected and the price you got."
     }
    ],
    "book_subtopics": [
@@ -574,9 +609,9 @@
    },
    "status": "published",
    "revision": {
-    "version": "0.9.0",
+    "version": "0.9.1",
     "date": "2026-12-24",
-    "note": "First version"
+    "note": "Added subtopics: Slippage"
    }
   },
   {
@@ -631,6 +666,10 @@
     {
      "name": "Inside and outside bars",
      "meaning": "Candles inside or around the previous one need a written rule."
+    },
+    {
+     "name": "Trending structure",
+     "meaning": "New highs or new lows keep forming in one direction."
     }
    ],
    "book_subtopics": [
@@ -710,9 +749,9 @@
    },
    "status": "published",
    "revision": {
-    "version": "0.9.0",
+    "version": "0.9.1",
     "date": "2026-12-24",
-    "note": "First version"
+    "note": "Added subtopics: Trending structure"
    }
   },
   {
@@ -901,6 +940,14 @@
     {
      "name": "Transition labelling rules",
      "meaning": "A fixed order for applying the labels, so two people agree."
+    },
+    {
+     "name": "Structural confirmation",
+     "meaning": "A finished close beyond the level, as your rule requires."
+    },
+    {
+     "name": "Structural invalidation",
+     "meaning": "The level or close that proves your reading wrong."
     }
    ],
    "book_subtopics": [
@@ -980,9 +1027,9 @@
    },
    "status": "published",
    "revision": {
-    "version": "0.9.0",
+    "version": "0.9.1",
     "date": "2026-12-24",
-    "note": "First version"
+    "note": "Added subtopics: Structural confirmation, Structural invalidation"
    }
   },
   {
@@ -1176,6 +1223,10 @@
     {
      "name": "Level-tolerance rules",
      "meaning": "How close two highs must be to count as equal, set before looking."
+    },
+    {
+     "name": "Swing-point liquidity",
+     "meaning": "Orders assumed to sit beyond confirmed swing highs and lows."
     }
    ],
    "book_subtopics": [
@@ -1259,9 +1310,9 @@
    },
    "status": "published",
    "revision": {
-    "version": "0.9.0",
+    "version": "0.9.1",
     "date": "2026-12-24",
-    "note": "First version"
+    "note": "Added subtopics: Swing-point liquidity"
    }
   },
   {
@@ -1451,6 +1502,14 @@
     {
      "name": "Double sweeps",
      "meaning": "The level is swept twice before any reaction."
+    },
+    {
+     "name": "Sweep identification test",
+     "meaning": "Level first, crossing second, close third, all inside the window."
+    },
+    {
+     "name": "Sweep invalidation",
+     "meaning": "Two closes in a row beyond the level cancel the sweep reading."
     }
    ],
    "book_subtopics": [
@@ -1531,9 +1590,9 @@
    },
    "status": "published",
    "revision": {
-    "version": "0.9.0",
+    "version": "0.9.1",
     "date": "2026-12-24",
-    "note": "First version"
+    "note": "Added subtopics: Sweep identification test, Sweep invalidation"
    }
   },
   {
@@ -1727,6 +1786,10 @@
     {
      "name": "Exhaustion filter",
      "meaning": "Skip extreme candles that may already be finished."
+    },
+    {
+     "name": "Momentum qualification",
+     "meaning": "The candle passes both size tests, or it does not count."
     }
    ],
    "book_subtopics": [
@@ -1806,9 +1869,9 @@
    },
    "status": "published",
    "revision": {
-    "version": "0.9.0",
+    "version": "0.9.1",
     "date": "2026-12-24",
-    "note": "First version"
+    "note": "Added subtopics: Momentum qualification"
    }
   },
   {
@@ -2133,6 +2196,10 @@
     {
      "name": "Block invalidation",
      "meaning": "A close through the far side ends it."
+    },
+    {
+     "name": "Block qualification",
+     "meaning": "Strong move, broken structure and a clear origin candle, all three."
     }
    ],
    "book_subtopics": [
@@ -2212,9 +2279,9 @@
    },
    "status": "published",
    "revision": {
-    "version": "0.9.0",
+    "version": "0.9.1",
     "date": "2026-12-24",
-    "note": "First version"
+    "note": "Added subtopics: Block qualification"
    }
   },
   {
@@ -2268,6 +2335,10 @@
     {
      "name": "Redundant-label check",
      "meaning": "Two names for one area do not count as two reasons."
+    },
+    {
+     "name": "Structural confluence",
+     "meaning": "Different reasons at one price; labels from the same candles are not independent."
     }
    ],
    "book_subtopics": [
@@ -2347,9 +2418,9 @@
    },
    "status": "published",
    "revision": {
-    "version": "0.9.0",
+    "version": "0.9.1",
     "date": "2026-12-24",
-    "note": "First version"
+    "note": "Added subtopics: Structural confluence"
    }
   },
   {
@@ -2689,6 +2760,10 @@
     {
      "name": "IST time conversion",
      "meaning": "India stays at UTC+5:30 all year."
+    },
+    {
+     "name": "Session proxies",
+     "meaning": "Session boxes are simple stand-ins; gold trades without one central opening bell."
     }
    ],
    "book_subtopics": [
@@ -2741,7 +2816,8 @@
     "LBMA",
     "CME-FC",
     "FOMC",
-    "SB"
+    "SB",
+    "BLS"
    ],
    "visual_assets": [
     "topic-18"
@@ -2777,9 +2853,9 @@
    },
    "status": "published",
    "revision": {
-    "version": "0.9.0",
+    "version": "0.9.1",
     "date": "2026-12-24",
-    "note": "First version"
+    "note": "Added subtopics: Session proxies"
    }
   },
   {
@@ -3021,13 +3097,18 @@
     {
      "text": "The links are stable enough to trade alone.",
      "evidence": "C"
+    },
+    {
+     "text": "US CPI and jobs reports are normally scheduled for 08:30 New York time.",
+     "evidence": "A"
     }
    ],
    "sources": [
     "CHIFED",
     "DFII",
     "FOMC",
-    "CFTC"
+    "CFTC",
+    "BLS"
    ],
    "visual_assets": [
     "topic-20"
@@ -3063,9 +3144,9 @@
    },
    "status": "published",
    "revision": {
-    "version": "0.9.0",
+    "version": "0.9.1",
     "date": "2026-12-24",
-    "note": "First version"
+    "note": "Added the official BLS schedule"
    }
   },
   {
@@ -3832,6 +3913,10 @@
     {
      "name": "Drawdown and risk of ruin",
      "meaning": "How deep losses go, and the chance of not recovering."
+    },
+    {
+     "name": "Planned risk-to-reward",
+     "meaning": "Compare the planned loss with the planned gain before entry."
     }
    ],
    "book_subtopics": [
@@ -3913,9 +3998,9 @@
    },
    "status": "published",
    "revision": {
-    "version": "0.9.0",
+    "version": "0.9.1",
     "date": "2026-12-24",
-    "note": "First version"
+    "note": "Added subtopics: Planned risk-to-reward"
    }
   },
   {
@@ -4125,6 +4210,14 @@
     {
      "name": "Regime robustness",
      "meaning": "Results split by trend, range and volatility."
+    },
+    {
+     "name": "Sample size",
+     "meaning": "Few trades give a wide range of possible true results."
+    },
+    {
+     "name": "Forward simulation",
+     "meaning": "Follow frozen rules on new prices, without real money."
     }
    ],
    "book_subtopics": [
@@ -4213,9 +4306,9 @@
    },
    "status": "published",
    "revision": {
-    "version": "0.9.0",
+    "version": "0.9.1",
     "date": "2026-12-24",
-    "note": "First version"
+    "note": "Added subtopics: Sample size, Forward simulation"
    }
   },
   {
@@ -4275,6 +4368,10 @@
     {
      "name": "Suspension and reset rules",
      "meaning": "When to stop, and how to restart."
+    },
+    {
+     "name": "Emotional discipline",
+     "meaning": "Decide while calm, then follow the written rule under pressure."
     }
    ],
    "book_subtopics": [
@@ -4354,9 +4451,9 @@
    },
    "status": "published",
    "revision": {
-    "version": "0.9.0",
+    "version": "0.9.1",
     "date": "2026-12-24",
-    "note": "First version"
+    "note": "Added subtopics: Emotional discipline"
    }
   },
   {

@@ -40,6 +40,7 @@ Separate block types by the order of events.
 | 15.7 | Failed-block lifecycle | From new, to tested, to failed, to retested. |
 | 15.8 | Breaker–FVG overlap | A breaker and a gap in the same place, often called a Unicorn. |
 | 15.9 | Redundant-label check | Two names for one area do not count as two reasons. |
+| 15.10 | Structural confluence | Different reasons at one price; labels from the same candles are not independent. |
 
 ## How it works
 
@@ -104,6 +105,7 @@ Some educators use one name for both types.
 
 | Version | Date | Change |
 |---|---|---|
+| 0.9.1 | 2026-12-24 | Added subtopics: Structural confluence |
 | 0.9.0 | 2026-12-24 | First version |
 
 ---

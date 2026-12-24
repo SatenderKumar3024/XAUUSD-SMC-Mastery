@@ -87,6 +87,7 @@ Relationships change over time; past links can fail.
 |---|---|
 | Real rates, inflation expectations and pessimism are studied drivers. | **A** · Established knowledge |
 | The links are stable enough to trade alone. | **C** · Unverified hypothesis |
+| US CPI and jobs reports are normally scheduled for 08:30 New York time. | **A** · Established knowledge |
 
 ## Checkpoint
 
@@ -99,6 +100,7 @@ Relationships change over time; past links can fail.
 - [FRED, Federal Reserve Bank of St. Louis: 10-year inflation-indexed Treasury yield (DFII10)](https://fred.stlouisfed.org/series/DFII10)
 - [Federal Reserve: FOMC meeting calendars](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)
 - [CFTC: Disaggregated Commitments of Traders, explanatory notes](https://www.cftc.gov/MarketReports/CommitmentsofTraders/DisaggregatedExplanatoryNotes/index.htm)
+- [US Bureau of Labor Statistics: Release schedule 2027](https://www.bls.gov/schedule/2027/home.htm)
 
 ## Related topics
 
@@ -109,6 +111,7 @@ Relationships change over time; past links can fail.
 
 | Version | Date | Change |
 |---|---|---|
+| 0.9.1 | 2026-12-24 | Added the official BLS schedule |
 | 0.9.0 | 2026-12-24 | First version |
 
 ---

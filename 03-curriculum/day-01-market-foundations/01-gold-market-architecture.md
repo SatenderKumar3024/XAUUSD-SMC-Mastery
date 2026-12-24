@@ -40,6 +40,9 @@ Nothing. Start here.
 | 1.7 | Spot–futures basis | The changing gap between futures and spot prices. |
 | 1.8 | Exchange for Physical (EFP) | A private swap that links futures positions with physical gold. |
 | 1.9 | Broker price feeds | Your chart shows your broker’s own quotes, not a world tape. |
+| 1.10 | Physical gold bars | Large bars held in vaults support the wholesale market; most traders never handle them. |
+| 1.11 | Institutional participants | Banks, funds, miners, refiners and central banks trade for different reasons. |
+| 1.12 | Price formation | The price forms where buyers and sellers in linked markets agree to trade. |
 
 ## How it works
 
@@ -99,6 +102,7 @@ London dealer trades are not published trade by trade.
 - [LBMA / ICE Benchmark Administration: LBMA Gold Price](https://www.lbma.org.uk/prices-and-data/lbma-gold-price/lbma-gold-price)
 - [World Gold Council: Gold market primer: market size and structure](https://www.gold.org/goldhub/research/market-primer/gold-market-primer-market-size-and-structure)
 - [Hauptfleisch, M., Putniņš, T. and Lucey, B. (2016): Who Sets the Price of Gold? London or New York, Journal of Futures Markets 36(6)](https://opus.lib.uts.edu.au/handle/10453/41414)
+- [Bank for International Settlements: OTC derivatives statistics at end-June 2025](https://www.bis.org/publ/otc_hy2512.htm)
 
 ## Related topics
 
@@ -112,6 +116,7 @@ London dealer trades are not published trade by trade.
 
 | Version | Date | Change |
 |---|---|---|
+| 0.9.1 | 2026-12-24 | Added subtopics: Physical gold bars, Institutional participants, Price formation |
 | 0.9.0 | 2026-12-24 | First version |
 
 ---

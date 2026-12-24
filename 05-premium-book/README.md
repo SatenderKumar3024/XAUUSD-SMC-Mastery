@@ -29,4 +29,4 @@ python scripts/build-book.py
 
 Versioned copies of the atlas are kept in `editions/archive/`. Fonts are included under the SIL Open Font License; the licences are in `assets/fonts/`.
 
-See the [design system](design-system/DESIGN.md), [editorial guidelines](editorial-guidelines.md) and [quality audit](quality-audits/audit-v0.9.0.md).
+See the [design system](design-system/DESIGN.md), [editorial guidelines](editorial-guidelines.md) and [quality audit](quality-audits/audit-v0.9.1.md).

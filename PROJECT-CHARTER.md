@@ -1,8 +1,8 @@
 # Project charter
 
 **Owner and author:** Satender Kumar  
-**Version:** 0.9.0  
-**Visibility:** private
+**Version:** 0.9.1  
+**Visibility:** public or private; the owner has said either is fine
 
 ## Purpose
 
@@ -19,7 +19,7 @@ Build a clear path from beginner to independent analyst of XAUUSD using Smart Mo
 
 ## Out of scope
 
-Trade signals, managed trading, profit claims, live trading during the course and any public release without the owner’s permission.
+Trade signals, managed trading, profit claims, live trading during the course.
 
 ## Principles
 

@@ -43,6 +43,7 @@ Convert session times correctly all year.
 | 18.10 | Holiday liquidity | Thin trading on UK, US and Asian holidays. |
 | 18.11 | DST calendar changes | UK and US clocks change on different dates. |
 | 18.12 | IST time conversion | India stays at UTC+5:30 all year. |
+| 18.13 | Session proxies | Session boxes are simple stand-ins; gold trades without one central opening bell. |
 
 ## How it works
 
@@ -101,6 +102,7 @@ Session boxes are conventions; gold has no single opening bell.
 - [CME Group: Gold futures and options fact card](https://www.cmegroup.com/content/dam/cmegroup/market-regulation/files/gold-futures-and-options-fact-card.pdf)
 - [Federal Reserve: FOMC meeting calendars](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)
 - [LuxAlgo: Silver Bullet concept page](https://www.luxalgo.com/library/concept/silver-bullet/)
+- [US Bureau of Labor Statistics: Release schedule 2027](https://www.bls.gov/schedule/2027/home.htm)
 
 ## Related topics
 
@@ -113,6 +115,7 @@ Session boxes are conventions; gold has no single opening bell.
 
 | Version | Date | Change |
 |---|---|---|
+| 0.9.1 | 2026-12-24 | Added subtopics: Session proxies |
 | 0.9.0 | 2026-12-24 | First version |
 
 ---

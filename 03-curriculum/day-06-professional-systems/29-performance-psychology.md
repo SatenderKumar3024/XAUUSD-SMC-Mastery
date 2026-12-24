@@ -41,6 +41,7 @@ Separate good decisions from good luck.
 | 29.8 | Hindsight and confirmation bias | Seeing patterns afterwards, or only what agrees. |
 | 29.9 | Process over outcome | Judge the decision before the result. |
 | 29.10 | Suspension and reset rules | When to stop, and how to restart. |
+| 29.11 | Emotional discipline | Decide while calm, then follow the written rule under pressure. |
 
 ## How it works
 
@@ -104,6 +105,7 @@ Self-reported feelings are rough data. This is not psychological advice.
 
 | Version | Date | Change |
 |---|---|---|
+| 0.9.1 | 2026-12-24 | Added subtopics: Emotional discipline |
 | 0.9.0 | 2026-12-24 | First version |
 
 ---
