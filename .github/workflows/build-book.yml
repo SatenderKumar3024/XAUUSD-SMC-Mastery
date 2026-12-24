@@ -1,0 +1,35 @@
+name: Build book
+on:
+  pull_request:
+    paths: ["03-curriculum/curriculum.json", "05-premium-book/source/components/**", "05-premium-book/design-system/tokens.json", "scripts/build-book.py"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: playwright install --with-deps chromium
+      - run: python scripts/validate-curriculum.py
+      - name: Build both books and previews
+        run: |
+          set -o pipefail
+          python scripts/build-book.py | tee build-report.txt
+      - name: Validate the PDFs
+        run: |
+          set -o pipefail
+          python scripts/validate-publication.py | tee -a build-report.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xauusd-books
+          path: |
+            05-premium-book/editions/*.pdf
+            05-premium-book/previews/
+            build-report.txt
+          retention-days: 14

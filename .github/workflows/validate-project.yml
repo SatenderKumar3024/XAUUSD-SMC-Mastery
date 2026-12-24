@@ -1,0 +1,26 @@
+name: Validate project
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pypdf
+      - run: python scripts/validate-curriculum.py
+      - run: python scripts/validate-links.py
+      - run: python scripts/validate-publication.py
+      - name: Generated lessons match the curriculum data
+        run: |
+          python scripts/build-visuals.py
+          python scripts/build-docs.py
+          git diff --exit-code
