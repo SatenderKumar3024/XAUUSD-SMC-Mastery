@@ -1,0 +1,2 @@
+label,equity_usd,risk_percent,cash_risk,entry,stop,stop_distance,cost_per_oz,contract_size_oz,lot_step,raw_lots,rounded_lots,planned_loss
+EXAMPLE - replace with your broker values,10000,0.5,=B2*C2/100,3000,2995,=ABS(E2-F2),0.3,100,0.01,=D2/((G2+H2)*I2),"=FLOOR(K2,J2)",=L2*I2*(G2+H2)
